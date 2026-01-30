@@ -9,13 +9,14 @@
 ## 👥 Equipo de Trabajo
 
 ### 🧑‍💼 Product Owner
-- **Nombre:** _(pendiente / por definir)_
+- **Nombre:** Tatiana de la Rosa
 
 ### 👨‍💻 Integrantes
 - Agustin Figueroa 
 - Laura Indabur
 - Sofía Gallo 
 - Martín Valencia  
+- Mariamny Del Valle Ramirez
 
 ---
 
