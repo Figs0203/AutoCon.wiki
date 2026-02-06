@@ -7,7 +7,7 @@
 ---
 ## 📦 Entregables
 
-1. [Sprint 0](./Sprint0)
+1. [Sprint 0](./Sprint 0)
 
 ---
 
