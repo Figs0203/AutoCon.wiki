@@ -5,6 +5,11 @@
 - **Equipo:** AutoCon  
 
 ---
+## 📦 Entregables
+
+1. [Sprint 0]()
+
+---
 
 ## 👥 Equipo de Trabajo
 
