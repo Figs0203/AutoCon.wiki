@@ -1,1 +1,1 @@
-# Sección 1: Generalidades del Proyecto
+# Definición del Producto
