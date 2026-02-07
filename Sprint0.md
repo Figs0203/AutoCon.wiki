@@ -161,7 +161,7 @@ Actúa como intermediaria entre la lógica de negocio y el almacenamiento persis
 
 - **Diagrama de componentes del sistema:**
 
-<img width="1660" height="809" alt="Arquitectura AutoCon" src="https://github.com/user-attachments/assets/9355adac-99cd-4bb1-a9c2-fff8fac920c8" />
+<img width="1660" height="509" alt="Arquitectura AutoCon" src="https://github.com/user-attachments/assets/9355adac-99cd-4bb1-a9c2-fff8fac920c8" />
 
 
 
