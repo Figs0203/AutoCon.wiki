@@ -28,6 +28,101 @@
 
 - **Modelado del dominio:**
 
+# Entidades del Dominio
+
+A continuación se describen las principales entidades que componen el dominio del negocio y la solución propuesta para el sistema AutoCon. Estas entidades representan los conceptos centrales sobre los cuales se construye la lógica de la aplicación.
+
+---
+
+## Usuario
+
+Representa a la persona que utiliza la aplicación móvil para interactuar con el sistema.  
+Generalmente corresponde a supervisores, técnicos o personal encargado de diligenciar información de obra.
+
+**Responsabilidades dentro del dominio**
+- Autenticarse en el sistema
+- Diligenciar formularios de supervisión
+- Consultar formularios previamente enviados
+- Interactuar con la aplicación móvil
+
+---
+
+## Administrador
+
+Representa al usuario con privilegios administrativos dentro del sistema.  
+Es responsable de la gestión y configuración general de la aplicación.
+
+**Responsabilidades dentro del dominio**
+- Gestionar usuarios del sistema
+- Crear, modificar y administrar formularios
+- Supervisar la información almacenada
+- Configurar parámetros generales del sistema
+
+---
+
+## Formulario
+
+Entidad central del dominio que representa un formato de supervisión técnica.  
+Define la estructura y el contenido que debe ser diligenciado por los usuarios.
+
+**Responsabilidades dentro del dominio**
+- Definir campos y tipos de datos
+- Asociarse a procesos de supervisión
+- Permitir versiones o modificaciones
+- Servir como plantilla para el diligenciamiento
+
+---
+
+## Registro de Formulario
+
+Representa una instancia diligenciada de un formulario por parte de un usuario.  
+Contiene la información específica capturada durante una supervisión.
+
+**Responsabilidades dentro del dominio**
+- Almacenar respuestas ingresadas por el usuario
+- Asociarse a un formulario específico
+- Mantener trazabilidad (fecha, usuario, estado)
+- Permitir consulta y análisis posterior
+
+---
+
+## Sesión
+
+Entidad que representa el estado de autenticación de un usuario dentro del sistema.
+
+**Responsabilidades dentro del dominio**
+- Mantener la identidad del usuario autenticado
+- Controlar el acceso a las funcionalidades
+- Gestionar tokens o credenciales temporales
+
+---
+
+## Evento de Sistema
+
+Representa sucesos relevantes dentro del sistema que pueden activar procesos automáticos.
+
+**Ejemplos**
+- Envío de un formulario
+- Creación de un usuario
+- Actualización de un formulario
+
+**Responsabilidades dentro del dominio**
+- Disparar flujos de automatización
+- Integrarse con sistemas externos (por ejemplo, n8n)
+- Facilitar notificaciones o procesos asincrónicos
+
+---
+
+## Persistencia de Datos
+
+Entidad conceptual que representa el almacenamiento de la información del sistema en una base de datos relacional (PostgreSQL).
+
+**Responsabilidades dentro del dominio**
+- Almacenar información de usuarios y formularios
+- Garantizar integridad y consistencia de los datos
+- Permitir recuperación eficiente de la información
+
+
 <img width="1340" height="410" alt="Autocon External Context" src="https://github.com/user-attachments/assets/fb8cceb9-4587-4f13-9381-673d870a1455" />
 
 
