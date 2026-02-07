@@ -33,7 +33,6 @@
 - **Diagrama de componentes del sistema:**
 
 <img width="1660" height="809" alt="Arquitectura AutoCon" src="https://github.com/user-attachments/assets/9355adac-99cd-4bb1-a9c2-fff8fac920c8" />
-<img width="2489" height="841" alt="Arquitectura AutoCon (2)" src="https://github.com/user-attachments/assets/9a89ce67-0b4a-4cf0-bc95-b7ac4237d760" />
 
 
 
