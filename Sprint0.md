@@ -28,7 +28,7 @@
 
 - **Modelado del dominio:**
 
-<img width="1340" height="610" alt="Autocon External Context" src="https://github.com/user-attachments/assets/fb8cceb9-4587-4f13-9381-673d870a1455" />
+<img width="1340" height="410" alt="Autocon External Context" src="https://github.com/user-attachments/assets/fb8cceb9-4587-4f13-9381-673d870a1455" />
 
 
 - **Descripción de los componentes:**
@@ -164,7 +164,7 @@ Actúa como intermediaria entre la lógica de negocio y el almacenamiento persis
 
 - **Diagrama de componentes del sistema:**
 
-<img width="1660" height="509" alt="Arquitectura AutoCon" src="https://github.com/user-attachments/assets/9355adac-99cd-4bb1-a9c2-fff8fac920c8" />
+<img width="1660" height="409" alt="Arquitectura AutoCon" src="https://github.com/user-attachments/assets/9355adac-99cd-4bb1-a9c2-fff8fac920c8" />
 
 
 
