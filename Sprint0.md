@@ -28,6 +28,9 @@
 
 - **Modelado del dominio:**
 
+<img width="1340" height="610" alt="Autocon External Context" src="https://github.com/user-attachments/assets/fb8cceb9-4587-4f13-9381-673d870a1455" />
+
+
 - **Descripción de los componentes:**
 
 La aplicación **AutoCon** está diseñada bajo una arquitectura **cliente–servidor**, con una separación clara entre **Frontend (React Native)** y **Backend (Django)**.  
