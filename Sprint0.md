@@ -28,9 +28,7 @@ La empresa TIP Interventoría de Proyectos presenta ineficiencias en el proceso 
 
 4. **Hardware**
 
-* Teléfonos inteligentes y tabletas: dispositivos utilizados por los supervisores para diligenciar los formatos en campo.
-
-* Computadores de oficina: equipos utilizados por las socias para revisar la información registrada en el sistema.
+* Teléfonos inteligentes y tabletas: dispositivos utilizados por los supervisores para diligenciar los formatos en campo y para revision por parte de las socias.
 
 ### Descripción del proceso de interacción:
 
