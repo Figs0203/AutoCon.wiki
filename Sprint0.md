@@ -98,7 +98,7 @@ _**Diferencia con nuestra propuesta de solución:**_ en este caso, Fulcrum es po
 
 Básicamente, todas estas aplicaciones ofrecen el mismo servicio, crear y diligenciar formularios. Pero ninguna de ellas tiene un objetivo claro, no se especializa en ningún sector, dejándolos de este modo como unas apps muy generales y, en ocasiones, un poco complicados de aplicar y adaptar a organizaciones especializadas en alguna rama, especialmente cuando se necesita gestionar una gran cantidad de formularios.
 Este no es el caso de Autocon, en la cual, se ofrecerá el mismo servicio pero para una empresa en particular, para que los usuarios puedan usarlo en aquellas ramas que realmente necesitan, y de este modo, facilitarles un poco más el trabajo y ahorrándoles tiempo. 
-Y si esta app tiene éxito, se puede expandir para otras compañías constructoras de Colombia 
+Y si esta app tiene éxito, se puede expandir para otras compañías constructoras de Colombia. 
 
 
 
