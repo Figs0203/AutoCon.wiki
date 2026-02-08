@@ -2,15 +2,56 @@
 
 ## Sección 1. Generalidades del Proyecto
 
-- **Descripción del Problema y su solución en software:**
+### Descripción del Problema y su solución en software:
 
-- **Personas y roles del proyecto:**
+La empresa TIP Interventoría de Proyectos presenta ineficiencias en el proceso de supervisión técnica e interventoría técnica debido al diligenciamiento manual y no integrado de formatos, lo que genera reprocesos, demoras en la revisión de información, riesgos de pérdida documental y dificultades en la trazabilidad de los reportes. Como solución, se propone desarrollar una aplicación móvil a la medida que permita a los supervisores diligenciar en campo los formatos digitales, firmarlos electrónicamente y almacenarlos automáticamente en la nube, facilitando su consulta en tiempo real por parte de la dirección de la empresa y mejorando la eficiencia, el control documental y la integración de los procesos de supervisión e interventoría técnica.
 
-- **Público objetivo y contexto:**
+### Personas y roles del proyecto:
 
-- **Descripción del proceso de interacción:**
+### Público objetivo y contexto:
 
-- **Glosario del términos:**
+1. **Supervisores de campo**
+
+* Profesionales encargados de realizar la supervisión técnica en obra. Utilizarán la aplicación móvil desde teléfonos o tabletas para diligenciar los formatos de supervisión técnica, firmarlos digitalmente y enviarlos automáticamente al repositorio en la nube. Son los principales generadores de información dentro del sistema.
+
+2. **Socias / Dirección de la empresa**
+
+* Usuarios con rol administrativo que accederán al sistema para revisar, validar y consultar los formatos diligenciados por los supervisores. Utilizarán la aplicación o el panel web para monitorear el avance de los proyectos y verificar la información registrada.
+
+3. **Software**
+
+* Aplicación móvil de supervisión técnica: sistema a desarrollar que permitirá diligenciar, firmar y enviar los formatos.
+
+* Box (nube empresarial): repositorio donde se almacenarán automáticamente los formatos y documentos generados.
+
+* Sistema de autenticación de usuarios: mecanismo de control de acceso al sistema (login).
+
+4. **Hardware**
+
+* Teléfonos inteligentes y tabletas: dispositivos utilizados por los supervisores para diligenciar los formatos en campo.
+
+* Computadores de oficina: equipos utilizados por las socias para revisar la información registrada en el sistema.
+
+### Descripción del proceso de interacción:
+
+El **usuario de campo** accede al sistema desde un dispositivo móvil, selecciona la obra correspondiente y diligencia los formatos técnicos exigidos por el proyecto en base a la supervisión estructural (NSR-10) . Luego adjunta evidencias fotográficas, guarda la información y la envía al sistema, el cual sincroniza automáticamente los documentos en la nube para su revisión.
+
+**Las socias** ingresan al sistema para consultar los proyectos activos y revisar los formatos enviados desde obra. Analizan el cumplimiento técnico de la normativa estructural (NSR-10), aprueban los registros o generan observaciones que quedan almacenadas en el sistema y sincronizadas en la nube para trazabilidad.
+
+### Glosario del términos:
+
+* Supervisión técnica:
+Proceso mediante el cual se verifica en obra que la ejecución de la construcción cumpla con los diseños estructurales, especificaciones técnicas y la normativa vigente.
+
+* Interventoría técnica:
+Actividad de control y seguimiento contractual, técnico, administrativo y financiero de un proyecto de construcción, asegurando el cumplimiento de las obligaciones establecidas entre las partes.
+
+* NSR-10:
+Reglamento Colombiano de Construcción Sismo Resistente que establece los requisitos técnicos obligatorios para el diseño, construcción y supervisión de edificaciones en Colombia.
+
+* Formato de inspección técnica:
+Documento físico o digital utilizado para registrar verificaciones realizadas en obra, incluyendo mediciones, observaciones, cumplimiento normativo y evidencias fotográficas.
+
 
 ## Sección 2. Determinación de necesidades
 
