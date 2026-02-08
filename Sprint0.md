@@ -265,17 +265,22 @@ Actúa como intermediaria entre la lógica de negocio y el almacenamiento persis
 
 # Diseño de Interfaces
   
-Inicio de sesión:  
+  
+### Inicio de sesión:  
 ![1](https://github.com/user-attachments/assets/43ced116-bfbf-4b5c-ac9a-8637a7b96a23)
   
-Panel principal:  
+  
+### Panel principal:  
 ![2](https://github.com/user-attachments/assets/57867e88-6717-4775-b841-10aad5bc041c)
   
-Formatos:  
+  
+### Formatos:  
 ![3](https://github.com/user-attachments/assets/3b4445ee-afc5-4e30-a822-c1e8768b46ee)
   
-Creación de formatos:  
+  
+### Creación de formatos:  
 ![4](https://github.com/user-attachments/assets/b28aae95-9686-4766-9f98-d31521174ab0)
   
-Perfil:  
+  
+### Perfil:  
 ![5](https://github.com/user-attachments/assets/615163d4-8f7b-4b7b-b22b-8666e63c20b4)
