@@ -53,9 +53,54 @@ Documento físico o digital utilizado para registrar verificaciones realizadas e
 
 ## Sección 2. Determinación de necesidades
 
-- **Requisitos funcionales:**
+### Requisitos funcionales:
+- El aplicativo debe permitir a los usuarios crear una cuenta mediante un proceso de registro.
+- El aplicativo debe guardar los datos de las personas en una base de datos.
+- El aplicativo debe permitir a los usuarios autorizados crear formularios de inspección.
+- El aplicativo debe almacenar los formularios y sus preguntas en una base de datos.
+- El aplicativo debe permitir diligenciar un formulario hasta su finalización.
+- El aplicativo debe permitir editar los formularios creados.
+- El aplicativo debe eliminar los formularios que ya no sean necesarios.
+- El aplicativo debe permitir buscar formularios específicos mediante filtros.
+- El aplicativo debe guardar de forma automática la información diligenciada por el usuario, permitiendo continuar el formulario desde el último punto guardado.
+- El aplicativo debe generar un documento pdf de los formularios diligenciados.
+- El aplicativo debe permitir a los usuarios listar los formularios incompletos.
+- El aplicativo debe permitir a los usuarios subir los formularios completos a la nube box. 
 
-- **Análisis de competencias:**
+
+
+### Requisitos No Funcionales:
+- El aplicativo debe responder en menos de 3 segundos al cargar algún formulario.
+- El aplicativo debe ser accesible desde dispositivos móviles y tablets.
+- El aplicativo debe tener una interfaz intuitiva, fácil de usar para los usuarios.
+- El aplicativo debe requerir la autenticación para acceder a sus funcionalidades.
+- El aplicativo debe permitir actualizaciones sin pérdida de información.
+- El aplicativo debe estar documentado  para los usuarios o futuros desarrolladores.
+- El aplicativo debe restringir el acceso según el rol del usuario.
+- El aplicativo debe ejecutarse correctamente en sistemas operativos comunes (Android, iOS, etc).
+- El aplicativo debe estar disponible el 99% del tiempo, evitando cualquier falla o caída del aplicativo.
+- El aplicativo debe permitir el uso del idioma español.
+
+
+
+
+### Análisis de competencias:
+Para este caso, se han encontrado algunas aplicaciones que tienen funciones similares a nuestro proyecto. Entre la que más se destaca es: Creación y diligenciamiento de formularios digitales.
+
+- **Google Forms:** permite la creación de formularios digitales, recolecta la información y exporta los datos. Actualmente, este aplicativo es gratuito para todo público.
+_**Diferencia con nuestra propuesta de valor:**_ Google Forms es una herramienta genérica, no está enfocado en un sector específico. Por otra parte, AutoCon se dedicará a crear un aplicativo en el que su enfoque sea la construcción y la verificación de la seguridad de las edificaciones.
+
+- **Jotform:** esta es otra aplicación en la que se puede crear formularios personalizados, se puede usar en dispositivos móviles y también generar reportes. Además, tiene un plan gratuito limitado y algunos planes de pagos.
+_**Diferencia con nuestra propuesta de solución:**_ Esta app es parecida a Google Forms, ya que es una herramienta de uso general que no está diseñada para un contexto técnico específico, además, cuando se trata de muchos formularios, Jotform no es muy efectivo para este caso, ya que a veces suele ser un poco complejo en este sentido. En cambio AutoCon tiene un enfoque un poco más  especializado y adaptado a los procesos propios de una constructora, también gestionará la cantidad de formularios que se necesiten de una forma más práctica e intuitiva, para que los usuarios autorizados se sientan cómodos con ella y puedan manejar todo fácilmente.
+
+- **Fulcrum:** esta app ofrece funcionalidades para la recolección de datos en campo, formularios de inspecciones y uso de conexión offline. Sin embargo, es una aplicación de pago.
+_**Diferencia con nuestra propuesta de solución:**_ en este caso, Fulcrum es poco flexible, cerrada y costosa, lo cual esto puede limitar un poco al usuario. Por otra parte, AutoCon se encargará de crear una solución más flexible, fácil de usar y que se pueda adaptar a las necesidades de la constructora.
+
+Básicamente, todas estas aplicaciones ofrecen el mismo servicio, crear y diligenciar formularios. Pero ninguna de ellas tiene un objetivo claro, no se especializa en ningún sector, dejándolos de este modo como unas apps muy generales y, en ocasiones, un poco complicados de aplicar y adaptar a organizaciones especializadas en alguna rama, especialmente cuando se necesita gestionar una gran cantidad de formularios.
+Este no es el caso de Autocon, en la cual, se ofrecerá el mismo servicio pero para una empresa en particular, para que los usuarios puedan usarlo en aquellas ramas que realmente necesitan, y de este modo, facilitarles un poco más el trabajo y ahorrándoles tiempo. 
+Y si esta app tiene éxito, se puede expandir para otras compañías constructoras de Colombia 
+
+
 
 ## Sección 3. _User Story Mapping_ y _Backlog_ del Producto:
 
