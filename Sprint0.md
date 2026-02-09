@@ -106,7 +106,8 @@ Y si esta app tiene éxito, se puede expandir para otras compañías constructor
 
 ### Story Mapping:
 
-<img src="https://github.com/tu_usuario/tu_repo/wiki/images/diagrama.png" alt="Diagrama" width="800" height="1200">
+<img src="images/storyMapping.jpg" alt="Diagrama de flujo" width="800">
+
 
 [Descargar PDF del Story Mapping](https://drive.google.com/uc?export=download&id=1vDflGuPI6Q5TlCSBbB8lhIk9bRkFEreL)
 
