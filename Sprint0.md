@@ -109,6 +109,16 @@ Y si esta app tiene éxito, se puede expandir para otras compañías constructor
 ### Backlog:
 
 ### Sprint 1 planning:
+# Historias de Usuario
+
+| ID    | Descripción                                   | Lista de Tareas | Criterios de Aceptación | Estimación de Esfuerzo | Responsable |
+|-------|-----------------------------------------------|----------------|------------------------|-----------------------|-------------|
+| HU-01 | Registro de usuario                           | - Diseñar interfaz de pantalla de registro<br>- Crear formulario con campos: nombre, apellido, email, contraseña<br>- Validar formato de email<br>- Conectar con base de datos para almacenar usuarios<br>- Manejar errores (email duplicado, campos vacíos) | 1. Registro funciona en Android y iOS<br>2. No permite emails duplicados<br>3. Muestra mensaje de confirmación tras registro exitoso<br>4. Datos se almacenan correctamente<br>5. Interfaz se adapta a diferentes tamaños de pantalla móvil |  |  |
+| HU-02 | Inicio de sesión                              | - Diseñar interfaz de login<br>- Validar campos vacíos<br>- Autenticación con base de datos<br>- Redirigir a pantalla principal tras login exitoso<br>- Mostrar mensajes de error para credenciales incorrectas | 1. Permite ingresar email y contraseña<br>2. Valida que ambos campos estén completos<br>3. Mensaje de error si credenciales incorrectas<br>4. Mantiene sesión activa mientras no cierre<br>5. Muestra opción "Olvidé mi contraseña" |  |  |
+| HU-03 | Crear Formularios de Inspección Personalizados | - Diseñar interfaz de creación de formularios<br>- Marcar preguntas como obligatorias<br>- Botón "Guardar formulario" con validaciones<br>- Almacenar formulario y preguntas en base de datos<br>- Crear mensajes de confirmación y error | 1. Cada pregunta puede definir: texto, tipo de respuesta, obligatoria<br>2. Validar que formulario tenga al menos un nombre y una pregunta<br>3. Mensaje de confirmación al guardar<br>4. Almacenar formulario y preguntas correctamente<br>5. Pantalla carga en menos de 3 segundos |  |  |
+| HU-04 | Diligenciar formularios de inspección        | - Diseñar listado de formularios disponibles<br>- Visualizar formularios para diligenciar<br>- Interfaz de diligenciamiento secuencial<br>- Validar campos obligatorios<br>- Almacenar respuestas en base de datos<br>- Crear indicador de progreso | 1. No permite finalizar si faltan campos obligatorios<br>2. Respuestas se guardan correctamente<br>3. Muestra mensaje de confirmación al completar<br>4. Interfaz responsive y funcional en móviles<br>5. Cambio entre preguntas ocurre instantáneamente |  |  |
+| HU-05 | Generar reporte PDF                            | - Investigar e integrar librería para PDF<br>- Diseñar plantilla/layout del PDF<br>- Recuperar datos del formulario diligenciado<br>- Función de generación de PDF<br>- Manejar errores en la generación<br>- Probar con diferentes formularios | 1. Genera PDF solo de formularios finalizados<br>2. PDF incluye nombre del usuario<br>3. Mensaje claro si hay error<br>4. PDF generado en menos de 5 segundos<br>5. PDF se abre en Android y iOS |  |  |
+
 
 
 # Diseño de la Arquitectura
