@@ -106,7 +106,7 @@ Y si esta app tiene éxito, se puede expandir para otras compañías constructor
 
 ### Story Mapping:
 
-<img src="images/storyMapping.jpg" alt="Diagrama de flujo" width="2000" height="600">
+<img src="images/storyMapping.jpg" alt="Story Mapping" width="1900">
 
 
 [Descargar PDF del Story Mapping](https://drive.google.com/uc?export=download&id=1vDflGuPI6Q5TlCSBbB8lhIk9bRkFEreL)
@@ -132,6 +132,15 @@ Y si esta app tiene éxito, se puede expandir para otras compañías constructor
 # Diseño de la Arquitectura
 
 - **Alcance:**
+
+Nuestro proyecto desarrollará un **aplicativo móvil nativo** especializado para digitalizar el proceso de inspecciones en campo. Este MVP está diseñado para resolver el problema central identificado: la necesidad de una herramienta que permita gestionar y diligenciar **formularios de inspección técnica** de manera digital, generando documentación de cada intervención realizada.
+
+El sistema contempla un ciclo completo que incluye gestión de usuarios, creación y administración de **formularios personalizados** para el sector construcción, diligenciamiento de inspecciones en campo desde dispositivos móviles y generación de reportes en PDF.
+
+La aplicación será compatible con **Android e iOS**, con interfaz intuitiva y base de datos detallada.
+
+Debido a las limitaciones académicas y al alcance de un MVP, la app se enfocará únicamente en las funcionalidades esenciales para resolver el problema central. No se incluirán características como soporte en inglés, aplicación de escritorio, gráficos de análisis completos, accesibilidad avanzada o gestión de adjuntos multimedia pesados.
+
 
 - **Dimensiones del sistema y Requisitos no funcionales:**
 
