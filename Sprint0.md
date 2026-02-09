@@ -10,6 +10,9 @@ La empresa TIP Interventoría de Proyectos presenta ineficiencias en el proceso 
 
 ### Público objetivo y contexto:
 
+![Contexto](https://github.com/user-attachments/assets/f0896952-75ea-454b-bc35-2ea67aa94374)
+
+
 1. **Supervisores de campo**
 
 * Profesionales encargados de realizar la supervisión e interventoría técnica en obra. Utilizarán la aplicación móvil desde teléfonos o tabletas para diligenciar los formatos, firmarlos digitalmente y enviarlos automáticamente al repositorio en la nube. Son los principales generadores de información dentro del sistema.
@@ -26,7 +29,7 @@ La empresa TIP Interventoría de Proyectos presenta ineficiencias en el proceso 
 
 4. **Hardware**
 
-* Teléfonos inteligentes y tabletas: dispositivos utilizados por los supervisores para diligenciar los formatos en campo y para revision por parte de las socias.
+* Teléfonos inteligentes y tabletas: dispositivos utilizados por los supervisores para diligenciar los formatos en campo y para revisión por parte de las socias.
 
 ### Descripción del proceso de interacción:
 
