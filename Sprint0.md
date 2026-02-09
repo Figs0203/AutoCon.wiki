@@ -104,6 +104,13 @@ Y si esta app tiene éxito, se puede expandir para otras compañías constructor
 
 ## Sección 3. _User Story Mapping_ y _Backlog_ del Producto:
 
+### Story Mapping:
+
+### Backlog:
+
+### Sprint 1 planning:
+
+
 # Diseño de la Arquitectura
 
 - **Alcance:**
