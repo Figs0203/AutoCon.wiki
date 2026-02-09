@@ -105,8 +105,13 @@ Y si esta app tiene éxito, se puede expandir para otras compañías constructor
 ## Sección 3. _User Story Mapping_ y _Backlog_ del Producto:
 
 ### Story Mapping:
+![Story Mapping](https://github.com/user-attachments/assets/60b14d9f-ec90-4ced-a440-fab0820054f7)
+
+[Descargar PDF del Story Mapping](https://drive.google.com/uc?export=download&id=1vDflGuPI6Q5TlCSBbB8lhIk9bRkFEreL)
+
 
 ### Backlog:
+
 
 ### Sprint 1 planning:
 
