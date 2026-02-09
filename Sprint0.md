@@ -24,8 +24,6 @@ La empresa TIP Interventoría de Proyectos presenta ineficiencias en el proceso 
 
 * Box (nube empresarial): repositorio donde se almacenarán los formatos y documentos generados.
 
-* Sistema de autenticación de usuarios: mecanismo de control de acceso al sistema (login).
-
 4. **Hardware**
 
 * Teléfonos inteligentes y tabletas: dispositivos utilizados por los supervisores para diligenciar los formatos en campo y para revision por parte de las socias.
