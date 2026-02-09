@@ -12,17 +12,17 @@ La empresa TIP Interventoría de Proyectos presenta ineficiencias en el proceso 
 
 1. **Supervisores de campo**
 
-* Profesionales encargados de realizar la supervisión técnica en obra. Utilizarán la aplicación móvil desde teléfonos o tabletas para diligenciar los formatos de supervisión técnica, firmarlos digitalmente y enviarlos automáticamente al repositorio en la nube. Son los principales generadores de información dentro del sistema.
+* Profesionales encargados de realizar la supervisión e interventoría técnica en obra. Utilizarán la aplicación móvil desde teléfonos o tabletas para diligenciar los formatos, firmarlos digitalmente y enviarlos automáticamente al repositorio en la nube. Son los principales generadores de información dentro del sistema.
 
 2. **Socias / Dirección de la empresa**
 
-* Usuarios con rol administrativo que accederán al sistema para revisar, validar y consultar los formatos diligenciados por los supervisores. Utilizarán la aplicación o el panel web para monitorear el avance de los proyectos y verificar la información registrada.
+* Usuarios con rol administrativo que accederán al sistema para revisar, validar y consultar los formatos diligenciados por los supervisores. Utilizarán la aplicación para monitorear el avance de los proyectos y verificar la información registrada.
 
 3. **Software**
 
-* Aplicación móvil de supervisión técnica: sistema a desarrollar que permitirá diligenciar, firmar y enviar los formatos.
+* Aplicación móvil: sistema a desarrollar que permitirá diligenciar, firmar y enviar los formatos.
 
-* Box (nube empresarial): repositorio donde se almacenarán automáticamente los formatos y documentos generados.
+* Box (nube empresarial): repositorio donde se almacenarán los formatos y documentos generados.
 
 * Sistema de autenticación de usuarios: mecanismo de control de acceso al sistema (login).
 
@@ -34,7 +34,7 @@ La empresa TIP Interventoría de Proyectos presenta ineficiencias en el proceso 
 
 El **usuario de campo** accede al sistema desde un dispositivo móvil, selecciona la obra correspondiente y diligencia los formatos técnicos exigidos por el proyecto en base a la supervisión estructural (NSR-10) . Luego adjunta evidencias fotográficas, guarda la información y la envía al sistema, el cual sincroniza automáticamente los documentos en la nube para su revisión.
 
-**Las socias** ingresan al sistema para consultar los proyectos activos y revisar los formatos enviados desde obra. Analizan el cumplimiento técnico de la normativa estructural (NSR-10), aprueban los registros o generan observaciones que quedan almacenadas en el sistema y sincronizadas en la nube para trazabilidad.
+**Las socias** ingresan al sistema para consultar los proyectos activos y revisar los formatos enviados desde obra. Analizan el cumplimiento técnico de la normativa estructural (NSR-10), generan observaciones que quedan almacenadas en el sistema y sincronizadas en la nube para trazabilidad.
 
 ### Glosario del términos:
 
