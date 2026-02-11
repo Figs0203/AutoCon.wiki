@@ -143,7 +143,7 @@ La aplicación será compatible con **Android e iOS**, con interfaz intuitiva y 
 Debido a las limitaciones académicas y al alcance de un MVP, la app se enfocará únicamente en las funcionalidades esenciales para resolver el problema central. No se incluirán características como soporte en inglés, aplicación de escritorio, gráficos de análisis completos, accesibilidad avanzada o gestión de adjuntos multimedia pesados.
 
 
-- **Dimensiones del sistema:**
+### Dimensiones del sistema:
 
 - **Cantidad de usuarios esperados:** hasta 30 usuarios simultáneos entre personal de campo y socios.  
 - **Peticiones por segundo:** hasta 10 solicitudes concurrentes, incluyendo carga de formularios y generación de reportes.  
@@ -156,7 +156,7 @@ Debido a las limitaciones académicas y al alcance de un MVP, la app se enfocar�
 - **Disponibilidad:** 99% del tiempo, evitando fallas críticas.
 
 
-- ** Requisitos no funcionales:**
+### Requisitos no funcionales:
 - El aplicativo debe responder en menos de 3 segundos al cargar algún formulario.  
 - El aplicativo debe ser accesible desde dispositivos móviles y tablets.  
 - El aplicativo debe tener una interfaz intuitiva, fácil de usar para los usuarios.  
