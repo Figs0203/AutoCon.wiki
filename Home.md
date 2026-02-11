@@ -11,7 +11,15 @@
 
 ---
 
+### 1. Weekly meetings
+
+i. [Weekly 1](./Weekly-1) 
+
+---
+
 ## 👥 Equipo de Trabajo
+
+***
 
 ### 🧑‍💼 Product Owner
 - **Nombre:** Tatiana de la Rosa
