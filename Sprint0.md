@@ -143,7 +143,30 @@ La aplicación será compatible con **Android e iOS**, con interfaz intuitiva y 
 Debido a las limitaciones académicas y al alcance de un MVP, la app se enfocará únicamente en las funcionalidades esenciales para resolver el problema central. No se incluirán características como soporte en inglés, aplicación de escritorio, gráficos de análisis completos, accesibilidad avanzada o gestión de adjuntos multimedia pesados.
 
 
-- **Dimensiones del sistema y Requisitos no funcionales:**
+- **Dimensiones del sistema:**
+
+- **Cantidad de usuarios esperados:** hasta 30 usuarios simultáneos entre personal de campo y socios.  
+- **Peticiones por segundo:** hasta 10 solicitudes concurrentes, incluyendo carga de formularios y generación de reportes.  
+- **Tamaño de la base de datos:** crecimiento promedio de 100 formularios por mes, cada uno con un tamaño aproximado de 50 KB incluyendo texto o imágenes
+- **Dispositivos de uso:** smartphones y tablets Android e iOS con versiones recientes.  
+- **Tiempo de respuesta esperado:** acciones críticas como cargas de formulario, guardado de datos o generación de PDF, en menos de 5 segundos.  
+- **Escenarios de uso:** trabajo en horario laboral con conectividad a internet estable, permitiendo generar formularios y reportes durante la jornada laboral.    
+- **Seguridad y control de acceso:** Roles de usuario como administrador, inspector, cifrado de datos sensibles, acceso restringido según rol.  
+- **Usabilidad y accesibilidad:** interfaz intuitiva y consistente, compatible con distintos tamaños de pantalla, accesible para usuarios con experiencia básica en tecnología.  
+- **Disponibilidad:** 99% del tiempo, evitando fallas críticas.
+
+
+- ** Requisitos no funcionales:**
+- El aplicativo debe responder en menos de 3 segundos al cargar algún formulario.  
+- El aplicativo debe ser accesible desde dispositivos móviles y tablets.  
+- El aplicativo debe tener una interfaz intuitiva, fácil de usar para los usuarios.  
+- El aplicativo debe requerir autenticación para acceder a sus funcionalidades.  
+- El aplicativo debe permitir actualizaciones sin pérdida de información.  
+- El aplicativo debe estar documentado para los usuarios o futuros desarrolladores.  
+- El aplicativo debe restringir el acceso según el rol del usuario.  
+- El aplicativo debe ejecutarse correctamente en sistemas operativos comunes (Android, iOS, etc).  
+- El aplicativo debe estar disponible el 99% del tiempo, evitando cualquier falla o caída del aplicativo.  
+- El aplicativo debe permitir el uso del idioma español.
 
 - **Modelado del dominio:**
 
