@@ -1,4 +1,4 @@
-### Weekly 1
+# Weekly 1
 
 - **Participantes:** Equipo AutoCon y Product Owner Tatiana de la Rosa 
 
