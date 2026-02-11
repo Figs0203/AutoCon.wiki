@@ -193,6 +193,7 @@ A continuación se describen las principales entidades que componen el dominio d
 ### Diagrama de clases 
 
 <img src="images/clases.png" alt="Diagrama de clases" width="1800">
+
 [Descargar archivo desde Google Drive](https://drive.google.com/uc?export=download&id=1-UAeS61MIfv1etknavpRSv5rN3ctFQJb)
 
 
