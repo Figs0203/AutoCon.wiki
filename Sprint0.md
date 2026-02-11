@@ -428,7 +428,8 @@ Actúa como intermediaria entre la lógica de negocio y el almacenamiento persis
   
 ---
   
-# Diseño de Interfaces
+# Diseño de Interfaces  
+Mock-up aprobado por la product owner  
   
   
 ### Inicio de sesión:  
