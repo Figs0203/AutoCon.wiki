@@ -1,7 +1,22 @@
-# Weekly 1
+# Weekly 1 (30/01/2026)
 
 - **Participantes:** Equipo AutoCon y Product Owner Tatiana de la Rosa 
 
-- **Agenda:** Preguntas y escucha por parte del equipo de los dolores de la empresa, plantear posibles soluciones digitalizadas a sus problemas, compromiso de investigar y proponer soluciones en nuestra siguiente reunión.
+- **Agenda:** Esta semana el equipo se reunión con el Producto Owner para hacerle algunas preguntas y escucha por parte del equipo de los dolores de la empresa, plantear posibles soluciones digitalizadas a sus problemas, compromiso de investigar y proponer soluciones en nuestra siguiente reunión. 
+Por los momentos no se tuvo ningún inconveniente ni dificultad.
+Para la siguiente reunión el equipo deberá presentar una propuesta de solución al Product Owner y así ver qué le parece.
 
 ![Prueba1](https://github.com/user-attachments/assets/d1e2cf76-c780-4fba-bd28-b30bd4c04418)
+
+
+
+
+# Weekly 2 (08/02/2026)
+
+- **Participantes:** Equipo AutoCon y Product Owner Tatiana de la Rosa 
+- **Agenda:** En esta reunión el equipo Autocon le presentó la idea de solución al Product Owner para escuchar sus opiniones o también sugerencias para que el proyecto sea mucho mejor. Por los momentos no se ha evidenciado dificultades en el proyecto. Para la siguiente reunión se tiene pensado avanzar un poco con el desarrollo, siguiendo las historias de usuario asignadas para cada uno, y así mostrarle los avances que se lleve al Product Owner
+
+![Weekly 8 02 2026 1](https://github.com/user-attachments/assets/c625c43c-66f3-4840-bba8-b8c80641bdf2)
+
+![Weekly 8 02 2026 2](https://github.com/user-attachments/assets/195c690d-0291-465e-8982-9a78d1eb0fb1)
+
