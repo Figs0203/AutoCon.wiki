@@ -29,7 +29,7 @@ i. [Weekly 1](./Weekly-1)
 - Laura Indabur
 - Sofía Gallo 
 - Martín Valencia  
-- Mariamny Del Valle Ramirez
+- Mariamny Ramírez
 
 ---
 
