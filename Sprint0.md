@@ -7,6 +7,25 @@
 La empresa TIP Interventoría de Proyectos presenta ineficiencias en el proceso de supervisión técnica e interventoría técnica debido al diligenciamiento manual y no integrado de formatos, lo que genera reprocesos, demoras en la revisión de información, riesgos de pérdida documental y dificultades en la trazabilidad de los reportes. Como solución, se propone desarrollar una aplicación móvil a la medida que permita a los supervisores diligenciar en campo los formatos digitales, firmarlos electrónicamente y almacenarlos automáticamente en la nube, facilitando su consulta en tiempo real por parte de la dirección de la empresa y mejorando la eficiencia, el control documental y la integración de los procesos de supervisión e interventoría técnica.
 
 ### Personas y roles del proyecto:
+<img width="1225" height="682" alt="image" src="https://github.com/user-attachments/assets/fdeefbab-c51d-4cda-bf4a-273250c07367" />
+
+- **Sofía Gallo:** Scrum Master
+- **Martin Valencia:** Arquitecto
+- **Mariamny Ramírez:** Programador
+- **Laura Indabour:** Programador
+- **Agustin Figueroa:** Programador
+
+<img width="423" height="537" alt="image" src="https://github.com/user-attachments/assets/b3404f04-ce4a-45d5-97ec-be50ae351107" />
+
+**Product Owner:** Tatiana de la Rosa Santa
+
+---
+
+<img width="460" height="460" alt="image" src="https://github.com/user-attachments/assets/cd87fece-ff28-47c9-aae1-6ac76845de83" />
+<img width="358" height="460" alt="image" src="https://github.com/user-attachments/assets/a47fa98f-68e8-4481-a506-eaf3f713a572" />
+
+
+**Asesores Academicos:** Wilmer Alberto Gil Moreno y Liliana Ruiz Palacio
 
 ### Público objetivo y contexto:
 
