@@ -13,7 +13,7 @@
 
 ### 1. Weekly meetings
 
-i. [Weekly 1](./Weekly-1) 
+i. [Weekly 1](./Weeklies) 
 
 ---
 
