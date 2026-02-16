@@ -188,7 +188,6 @@ Debido a las limitaciones académicas y al alcance de un MVP, la app se enfocar�
 - El aplicativo debe permitir el uso del idioma español.
 
 - **Modelado del dominio:**
-## Principales entidades del dominio del negocio y de la solución
 
 ### Usuario
 Representa a cualquier persona que interactúa con la aplicación. Incluye tanto a inspectores que diligencian formularios como a administradores que gestionan usuarios y formularios.
@@ -199,15 +198,13 @@ Documento digital que define las preguntas y estructuras necesarias para registr
 ### Pregunta
 Cada ítem o campo dentro de un formulario que solicita información específica durante una inspección.
 
-### Inspección
+### Inspección o Registro de Formulario
 Instancia de un formulario que ha sido diligenciado en campo por un usuario, registrando todas las respuestas.
 
 ### Reporte
 Documento generado a partir de una inspección finalizada, normalmente en formato PDF, que sirve como evidencia formal de la inspección realizada.
 
-# Entidades del Dominio
 
-A continuación se describen las principales entidades que componen el dominio del negocio y la solución propuesta para el sistema AutoCon. Estas entidades representan los conceptos centrales sobre los cuales se construye la lógica de la aplicación.
 
 ### Diagrama de clases 
 
@@ -217,6 +214,10 @@ A continuación se describen las principales entidades que componen el dominio d
 
 
 ---
+# Entidades del Dominio
+
+A continuación se describen las principales entidades que componen el dominio del negocio y la solución propuesta para el sistema AutoCon. Estas entidades representan los conceptos centrales sobre los cuales se construye la lógica de la aplicación.
+
 
 ## Usuario
 
