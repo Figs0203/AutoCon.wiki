@@ -190,14 +190,14 @@ Debido a las limitaciones académicas y al alcance de un MVP, la app se enfocar�
 
 ### Modelado del dominio:
 
-- **Usuario: **  Representa a cualquier persona que interactúa con la aplicación. Incluye tanto a inspectores que diligencian formularios como a administradores que gestionan usuarios y formularios.
+- **Usuario:**  Representa a cualquier persona que interactúa con la aplicación. Incluye tanto a inspectores que diligencian formularios como a administradores que gestionan usuarios y formularios.
 
-- **Formulario de Inspección: ** Documento digital que define las preguntas y estructuras necesarias para registrar las inspecciones en campo.
+- **Formulario de Inspección:** Documento digital que define las preguntas y estructuras necesarias para registrar las inspecciones en campo.
 
-- **Pregunta: ** Cada ítem o campo dentro de un formulario que solicita información específica durante una inspección.
+- **Pregunta:** Cada ítem o campo dentro de un formulario que solicita información específica durante una inspección.
 - **Inspección o Registro de Formulario: **  Instancia de un formulario que ha sido diligenciado en campo por un usuario, registrando todas las respuestas.
 
-- ** Reporte: ** Documento generado a partir de una inspección finalizada, normalmente en formato PDF, que sirve como evidencia formal de la inspección realizada.
+- ** Reporte:** Documento generado a partir de una inspección finalizada, normalmente en formato PDF, que sirve como evidencia formal de la inspección realizada.
 
 
 
