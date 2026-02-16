@@ -195,9 +195,10 @@ Debido a las limitaciones académicas y al alcance de un MVP, la app se enfocar�
 - **Formulario de Inspección:** Documento digital que define las preguntas y estructuras necesarias para registrar las inspecciones en campo.
 
 - **Pregunta:** Cada ítem o campo dentro de un formulario que solicita información específica durante una inspección.
-- **Inspección o Registro de Formulario: **  Instancia de un formulario que ha sido diligenciado en campo por un usuario, registrando todas las respuestas.
 
-- ** Reporte:** Documento generado a partir de una inspección finalizada, normalmente en formato PDF, que sirve como evidencia formal de la inspección realizada.
+- **Inspección o Registro de Formulario:**  Instancia de un formulario que ha sido diligenciado en campo por un usuario, registrando todas las respuestas.
+
+- **Reporte:** Documento generado a partir de una inspección finalizada, normalmente en formato PDF, que sirve como evidencia formal de la inspección realizada.
 
 
 
