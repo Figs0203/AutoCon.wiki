@@ -20,3 +20,19 @@ Para la siguiente reunión el equipo deberá presentar una propuesta de solució
 
 ![Weekly 8 02 2026 2](https://github.com/user-attachments/assets/195c690d-0291-465e-8982-9a78d1eb0fb1)
 
+
+
+
+
+# Weekly 3 (01/03/2026)
+- **Participantes:** Equipo AutoCon
+- **Agenda:** En este encuentro el equipo de trabajo Autocon estuvo revisando nuevamente las historias de usuario (HU) asignadas a cada integrante. Durante la reunión se decidió realizar una reasignación de algunas HU con el objetivo de mejorar el avance del proyecto y asegurar que se pueda presentar un MVP funcional al Product Owner
+Adicionalmente se revisó la arquitectura del proyecto, para verificar que la estructura actual sea adecuada y permitir que todos los integrantes puedan trabajar sobre este mismo de manera organizada
+
+Esa semana no se tuvo ningún inconveniente, simplemente fue la reasignación de las HU.
+
+En la siguiente sesión se espera contar con avances en el desarrollo del MVP, de modo que los integrantes del equipo puedan revisarlos y realizar una retroalimentación conjunta que permita mejorar cada una de las funcionalidades.
+
+
+![WhatsApp Image 2026-03-01 at 10 48 38 AM](https://github.com/user-attachments/assets/ac8963da-44db-4014-a1a6-3c77b95cb891)
+
