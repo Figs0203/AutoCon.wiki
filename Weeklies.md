@@ -16,7 +16,11 @@
 # Weekly 2 (08/02/2026)
 
 - **Participantes:** Equipo AutoCon y Product Owner Tatiana de la Rosa 
-- **Agenda:** En esta reunión el equipo Autocon le presentó la idea de solución al Product Owner para escuchar sus opiniones o también sugerencias para que el proyecto sea mucho mejor. Por los momentos no se ha evidenciado dificultades en el proyecto. Para la siguiente reunión se tiene pensado avanzar un poco con el desarrollo, siguiendo las historias de usuario asignadas para cada uno, y así mostrarle los avances que se lleve al Product Owner
+- **Agenda:** En esta reunión el equipo Autocon le presentó la idea de solución al Product Owner para escuchar sus opiniones o también sugerencias para que el proyecto sea mucho mejor. 
+
+- **Dificultades:** Por los momentos no se ha evidenciado dificultades en el proyecto. 
+
+- **Próxima sesión:** Para la siguiente reunión se tiene pensado avanzar un poco con el desarrollo, siguiendo las historias de usuario asignadas para cada uno, y así mostrarle los avances que se lleve al Product Owner
 
 ![Weekly 8 02 2026 1](https://github.com/user-attachments/assets/c625c43c-66f3-4840-bba8-b8c80641bdf2)
 
@@ -28,26 +32,30 @@
 
 - **Participantes:** Equipo AutoCon
 - **Agenda:** Para esta sesión no se realizó una reunión formal, pero se estaba trabajando en una parte fundamental del proyecto. El equipo estuvo configurando bien la estructura que se va a seguir, de manera que al momento de codificar, se pueda seguir un orden para cada funcionalidad para que todo funcione bien y haya una buena organización.
-No se considera que hubo dificultades en esta semana, solamente es saber cómo estructurar bien cada componente del back y el front para que todo pueda funcionar bien.
-Para la siguiente reunión se espera tener la estructura del proyecto bien organizado para comenzar a trabajar.
+
+- **Inconvenientes:** No se considera que hubo dificultades en esta semana, solamente es saber cómo estructurar bien cada componente del back y el front para que todo pueda funcionar bien.
+
+- **Próxima sesión:** Para la siguiente reunión se espera tener la estructura del proyecto bien organizado para comenzar a trabajar.
 
 
 # Weekly 4 (22/02/2026)
 
 - **Participantes:** Equipo AutoCon
 - **Agenda:** Esta semana no se pudo realizar una reunión formal, pero el equipo ya tenía lista la estructura a seguir del proyecto, esta parte ya se subió al repositorio correctamente para trabajar. Adicionalmente, también se quería tener una plantilla o formato, el cual esta sería la base para diligenciamiento de los formularios. Así que el equipo estuvo trabajando en organizar bien esa plantilla, pasando algunas preguntas que se tenían en un Excel de la compañía de la Product Owner a un formato JSON, de manera que al momento de trabajar, se pueda tener  esta parte como base para hacer las pruebas y así asegurar de que las funcionalidades están bien implementadas. 
-Para esta semana no se considera que hubo dificultades, solamente es trabajar para organizar bien la plantilla a utilizar.
-Para la siguiente sesión se tiene pensado tener lista la plantilla para trabajar 
+
+- **Inconvenientes:** Para esta semana no se considera que hubo dificultades, solamente es trabajar para organizar bien la plantilla a utilizar.
+
+- **Próxima sesión:** Para la siguiente sesión se tiene pensado tener lista la plantilla para trabajar 
 
 
 # Weekly 5 (01/03/2026)
 - **Participantes:** Equipo AutoCon
 - **Agenda:** En este encuentro el equipo de trabajo Autocon estuvo revisando nuevamente las historias de usuario (HU) asignadas a cada integrante. Durante la reunión se decidió realizar una reasignación de algunas HU con el objetivo de mejorar el avance del proyecto y asegurar que se pueda presentar un MVP funcional al Product Owner
-Adicionalmente se revisó la arquitectura del proyecto, para verificar que la estructura actual sea adecuada y permitir que todos los integrantes puedan trabajar sobre este mismo de manera organizada
+Adicionalmente se revisó la plantilla a trabajar en el proyecto (ya que todavía no se había podido terminar) para verificar qué otras cosas faltaban para así tenerlo lo más completo posible.
 
-Esa semana no se tuvo ningún inconveniente, simplemente fue la reasignación de las HU.
+- **Inconvenientes:** Esa semana no se tuvo ningún inconveniente, simplemente fue la reasignación de las HU y la revisión de la plantilla 
 
-En la siguiente sesión se espera contar con avances en el desarrollo del MVP, de modo que los integrantes del equipo puedan revisarlos y realizar una retroalimentación conjunta que permita mejorar cada una de las funcionalidades.
+- **Próxima sesión:** En la siguiente sesión se espera tener completamente lista la plantilla para los diligenciamientos.
 
 
 ![WhatsApp Image 2026-03-01 at 10 48 38 AM](https://github.com/user-attachments/assets/ac8963da-44db-4014-a1a6-3c77b95cb891)
