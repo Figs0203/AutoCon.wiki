@@ -31,11 +31,11 @@
 # Weekly 3 (15/02/2026)
 
 - **Participantes:** Equipo AutoCon
-- **Agenda:** Para esta sesión no se realizó una reunión formal, pero se estaba trabajando en una parte fundamental del proyecto. El equipo estuvo configurando bien la estructura que se va a seguir, de manera que al momento de codificar, se pueda seguir un orden para cada funcionalidad para que todo funcione bien y haya una buena organización.
+- **Agenda:** Para esta sesión no se realizó una reunión formal, pero se estaba trabajando en una parte fundamental del proyecto. El equipo estuvo configurando bien la estructura que se va a seguir para el proyecto, es decir, configurar bien cómo se va a organizar cada componente a trabajar, de manera que al momento de codificar, se pueda seguir un orden para cada funcionalidad para que todo funcione correctamente.
 
 - **Inconvenientes:** No se considera que hubo dificultades en esta semana, solamente es saber cómo estructurar bien cada componente del back y el front para que todo pueda funcionar bien.
 
-- **Próxima sesión:** Para la siguiente reunión se espera tener la estructura del proyecto bien organizado para comenzar a trabajar.
+- **Próxima sesión:** Para la siguiente reunión se espera tener la estructura del proyecto bien organizada para comenzar a trabajar.
 
 
 # Weekly 4 (22/02/2026)
@@ -60,3 +60,8 @@ Adicionalmente se revisó la plantilla a trabajar en el proyecto (ya que todaví
 
 ![WhatsApp Image 2026-03-01 at 10 48 38 AM](https://github.com/user-attachments/assets/ac8963da-44db-4014-a1a6-3c77b95cb891)
 
+
+
+# Weekly 6 (09/03/2026)
+- **Participantes:** Equipo AutoCon
+- **Agenda:**
