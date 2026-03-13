@@ -3,8 +3,10 @@
 - **Participantes:** Equipo AutoCon y Product Owner Tatiana de la Rosa 
 
 - **Agenda:** Esta semana el equipo se reunión con el Producto Owner para hacerle algunas preguntas y escucha por parte del equipo de los dolores de la empresa, plantear posibles soluciones digitalizadas a sus problemas, compromiso de investigar y proponer soluciones en nuestra siguiente reunión. 
-Por los momentos no se tuvo ningún inconveniente ni dificultad.
-Para la siguiente reunión el equipo deberá presentar una propuesta de solución al Product Owner y así ver qué le parece.
+
+- **Inconvenientes:** Por los momentos no se tuvo ningún inconveniente ni dificultad.
+
+- **Próxima sesión:** Para la siguiente reunión el equipo deberá presentar una propuesta de solución al Product Owner y así ver qué le parece.
 
 ![Prueba1](https://github.com/user-attachments/assets/d1e2cf76-c780-4fba-bd28-b30bd4c04418)
 
