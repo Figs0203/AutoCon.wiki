@@ -22,9 +22,23 @@ Para la siguiente reunión el equipo deberá presentar una propuesta de solució
 
 
 
+# Weekly 3 (15/02/2026)
+
+- **Participantes:** Equipo AutoCon
+- **Agenda:** Para esta sesión no se realizó una reunión formal, pero se estaba trabajando en una parte fundamental del proyecto. El equipo estuvo configurando bien la estructura que se va a seguir, de manera que al momento de codificar, se pueda seguir un orden para cada funcionalidad para que todo funcione bien y haya una buena organización.
+No se considera que hubo dificultades en esta semana, solamente es saber cómo estructurar bien cada componente del back y el front para que todo pueda funcionar bien.
+Para la siguiente reunión se espera tener la estructura del proyecto bien organizado para comenzar a trabajar.
 
 
-# Weekly 3 (01/03/2026)
+# Weekly 4 (22/02/2026)
+
+- **Participantes:** Equipo AutoCon
+- **Agenda:** Esta semana no se pudo realizar una reunión formal, pero el equipo ya tenía lista la estructura a seguir del proyecto, esta parte ya se subió al repositorio correctamente para trabajar. Adicionalmente, también se quería tener una plantilla o formato, el cual esta sería la base para diligenciamiento de los formularios. Así que el equipo estuvo trabajando en organizar bien esa plantilla, pasando algunas preguntas que se tenían en un Excel de la compañía de la Product Owner a un formato JSON, de manera que al momento de trabajar, se pueda tener  esta parte como base para hacer las pruebas y así asegurar de que las funcionalidades están bien implementadas. 
+Para esta semana no se considera que hubo dificultades, solamente es trabajar para organizar bien la plantilla a utilizar.
+Para la siguiente sesión se tiene pensado tener lista la plantilla para trabajar 
+
+
+# Weekly 5 (01/03/2026)
 - **Participantes:** Equipo AutoCon
 - **Agenda:** En este encuentro el equipo de trabajo Autocon estuvo revisando nuevamente las historias de usuario (HU) asignadas a cada integrante. Durante la reunión se decidió realizar una reasignación de algunas HU con el objetivo de mejorar el avance del proyecto y asegurar que se pueda presentar un MVP funcional al Product Owner
 Adicionalmente se revisó la arquitectura del proyecto, para verificar que la estructura actual sea adecuada y permitir que todos los integrantes puedan trabajar sobre este mismo de manera organizada
