@@ -64,4 +64,10 @@ Adicionalmente se revisó la plantilla a trabajar en el proyecto (ya que todaví
 
 # Weekly 6 (09/03/2026)
 - **Participantes:** Equipo AutoCon
-- **Agenda:**
+- **Agenda:** En esta sesión el equipo Autocon estuvo hablando acerca de cómo iba cada uno con el desarrollo de las HU (Historias de Usuario) que le fueron asignadas a cada uno, se estuvo viendo la manera de hacerlo correctamente. También se estuvo conversando acerca de la estructura del proyecto, ya que se tenían algunas dudas al respecto.
+
+- Inconvenientes: No se tuvo ningún problema al respecto, simplemente fue una aclaración de dudas acerca de la organización del trabajo.
+
+- Próxima sesión: Se tiene pensado hablar acerca de la implementación de la plantilla a nivel local de cada integrante, para así poder trabajar bien en el proyecto y luego poder subir los avances al repositorio.
+
+![WhatsApp Image 2026-03-09 at 1 41 28 PM](https://github.com/user-attachments/assets/37680468-9353-454c-8929-f2698d8a6680)
