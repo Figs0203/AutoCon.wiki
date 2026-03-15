@@ -68,6 +68,17 @@ Adicionalmente se revisó la plantilla a trabajar en el proyecto (ya que todaví
 
 - **Inconvenientes:** No se tuvo ningún problema al respecto, simplemente fue una aclaración de dudas acerca de la organización del trabajo.
 
-- **Próxima sesión:** Se tiene pensado hablar acerca de la implementación de la plantilla a nivel local de cada integrante, para así poder trabajar bien en el proyecto y luego poder subir los avances al repositorio.
+- **Próxima sesión:** Se tiene pensado hablar acerca de la implementación de la plantilla a nivel local de cada integrante, para así poder trabajar bien en el proyecto.
 
 ![WhatsApp Image 2026-03-09 at 1 41 28 PM](https://github.com/user-attachments/assets/37680468-9353-454c-8929-f2698d8a6680)
+
+
+
+
+# Weekly 7 (14/03/2026)
+- **Participantes:** Equipo AutoCon
+- **Agenda:** En este encuentro el equipo de trabajo Autocon se reunió para organizar bien la estructura del proyecto a nivel local para cada integrante, de manera que no haya complicaciones ni confusiones a la hora de trabajar, actualizar el repositorio y así subir los cambios al GitHub.
+- **Inconvenientes:** No mucho, de pronto un poco de confusiones ya que algunos integrantes aún no tenían el repositorio local, entonces hubo que consultar e indagar bien cómo configurarlo en el equipo de cada uno. Sin embargo, no fue algo muy complicado, se pudo solucionar rápidamente.
+- **Próxima sesión:** Se espera tener algunos avances del proyecto con base a lo que se tiene hasta el momento, y si surgen dudas, aclararlas para que todo funcione correctamente.
+
+![WhatsApp Image 2026-03-14 at 5 38 02 PM](https://github.com/user-attachments/assets/d230196b-325c-4407-aedf-98fb6ccdd68f)
