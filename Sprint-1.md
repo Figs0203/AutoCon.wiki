@@ -122,8 +122,26 @@ ruff check . --fix
 ruff format .
 ```
 
-### Extras
- 
+## Extras
+
+### Branching strategy
+
+Para la gestión del código fuente se adoptó una estrategia de branching basada en el uso de ramas con prefijo `feature/`, siguiendo un enfoque simplificado de GitHub Flow.
+
+En esta estrategia, cada nueva funcionalidad se desarrolla en una rama independiente creada a partir de la rama principal (`main`), permitiendo trabajar de forma organizada sin afectar el código estable.
+
+La convención utilizada es:
+
+- `feature/nombre-funcionalidad` → nuevas funcionalidades
+<img width="280" height="174" alt="image" src="https://github.com/user-attachments/assets/41a5731a-4499-44a9-a1c7-bb4672b47a9f" />
+
+[Ver ramas del repositorio](https://github.com/Figs0203/AutoCon/branches)
+
+### Justificación
+
+Se eligió este enfoque por su simplicidad y facilidad de uso, siendo adecuado para proyectos de tamaño pequeño a mediano.  
+A diferencia de estrategias más complejas como **GitFlow**, este modelo nos permitía tener un flujo de trabajo más ágil, reduciendo la complejidad en la gestión de ramas y facilitando la integración continua de cambios.
+
 ---
  
 ## Sección 6: Desarrollo del Código
