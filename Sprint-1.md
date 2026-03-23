@@ -62,7 +62,7 @@ Cada uno de estos segmentos comparte la necesidad de **registrar información t�
  
 ## Sección 5: Calidad de Software
  
-### Estándares de Nombramiento
+## Estándares de Nombramiento
 
 Para mantener consistencia y claridad en el código del proyecto, adoptamos el estándar PEP 8, ampliamente utilizado en el desarrollo con Python. Este estándar define buenas prácticas en aspectos como el nombramiento de variables, funciones y clases, así como la organización general del código.
 
@@ -86,7 +86,7 @@ Estas reglas las aplicamos sobre el código existente con el fin de mejorar la l
 - https://recursospython.com/pep8es.pdf  
 - https://docs.mindsdb.com/contribute/python-coding-standards  
 
-### Análisis Estático de Código
+## Análisis Estático de Código
 
 Con el objetivo de validar la calidad del código y asegurar el cumplimiento de los estándares definidos, utilizamos la herramienta **Ruff**.
 
@@ -121,6 +121,11 @@ ruff check .
 ruff check . --fix
 ruff format .
 ```
+Identificamos errores de estilo y advertencias en el código los cuales corregimos de forma automática y unos de manera manual: 
+* [Algunas advertencias que mostró](https://drive.google.com/file/d/1tPFOGQ_SEEsWndAdf3wkgJ8nmelbsLdq/view?usp=sharing)
+
+Luego con con todas las correcciones aplicadas, ejecutamos nuevamente para confirmar que el código cumple con las reglas definidas:
+<img width="826" height="182" alt="image" src="https://github.com/user-attachments/assets/6f510fec-5e41-4353-a1ab-0f4c3fd86f6a" />
 
 ## Extras
 
