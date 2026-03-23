@@ -63,9 +63,65 @@ Cada uno de estos segmentos comparte la necesidad de **registrar información t�
 ## Sección 5: Calidad de Software
  
 ### Estándares de Nombramiento
- 
+
+Para mantener consistencia y claridad en el código del proyecto, adoptamos el estándar PEP 8, ampliamente utilizado en el desarrollo con Python. Este estándar define buenas prácticas en aspectos como el nombramiento de variables, funciones y clases, así como la organización general del código.
+
+Su **implementación** permite que el código sea más legible y uniforme, facilitando que cualquier miembro del equipo pueda entenderlo y trabajar sobre él sin dificultad. Además, reduce la probabilidad de errores causados por inconsistencias en los nombres o estructuras, y mejora el mantenimiento del sistema a medida que el proyecto crece.
+
+Se definieron las siguientes convenciones:
+
+- **Funciones y variables:** snake_case  
+  Ej: `guardar_formulario`, `register_user`  
+
+- **Clases:** PascalCase  
+  Ej: `FormatoTecnico`, `UserProfile`  
+
+- **Constantes:** MAYÚSCULAS  
+  Ej: `ESTADO_CHOICES`  
+
+
+Estas reglas las aplicamos sobre el código existente con el fin de mejorar la legibilidad, mantener uniformidad y facilitar el trabajo colaborativo.
+
+**Referencias:**
+- https://recursospython.com/pep8es.pdf  
+- https://docs.mindsdb.com/contribute/python-coding-standards  
+
 ### Análisis Estático de Código
- 
+
+Con el objetivo de validar la calidad del código y asegurar el cumplimiento de los estándares definidos, utilizamos la herramienta **Ruff**.
+
+### Configuración
+
+La herramienta fue configurada mediante el archivo `pyproject.toml`, definiendo:
+
+- Reglas de estilo (E) basadas en PEP 8  
+- Detección de errores en el código (F)  
+- Advertencias de buenas prácticas (W)  
+- Organización automática de imports (I)  
+- Validación de convenciones de nombramiento (N)  
+
+Adicionalmente:
+
+- Longitud máxima de línea: 88 caracteres  
+- Exclusión de carpetas no relevantes (`__pycache__`, `.ruff_cache`, migraciones)
+
+---
+
+### Ejecución
+
+Primero se debe instalar en el entorno de desarrollo con:
+```bash
+pip install ruff
+```
+
+Se ejecutó el análisis sobre el proyecto utilizando:
+
+```bash
+ruff check .
+ruff check . --fix
+ruff format .
+```
+
 ### Extras
  
 ---
