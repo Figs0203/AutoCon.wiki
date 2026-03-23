@@ -42,8 +42,6 @@ Cada uno de estos segmentos comparte la necesidad de **registrar información t�
 
 AutoCon está diseñado para atender las necesidades de tres perfiles de clientes diferenciados dentro del sector de la construcción en Colombia.
 
----
-
 #### 1. Supervisores técnicos e inspectores de campo
 
 **Perfil general**
@@ -57,8 +55,6 @@ Son ingenieros civiles, arquitectos o profesionales afines encargados de verific
 - Tienen alta aversión al riesgo legal: cualquier herramienta que mejore la trazabilidad de sus actuaciones profesionales se percibe como un beneficio directo.
 - Su principal pain point es tener que transcribir en oficina la información recolectada en campo, generando reprocesos y riesgo de pérdida documental.
 
----
-
 #### 2. Empresas de interventoría y supervisión técnica (dirección)
 
 **Perfil general**
@@ -71,8 +67,6 @@ Son las organizaciones que gestionan a los supervisores técnicos. En el caso de
 - Valoran la centralización de la información: un único sistema que consolide los registros de todos sus proyectos, eliminando archivos dispersos en correos y carpetas locales.
 - Su principal pain point es la inconsistencia en la calidad de los registros generados por distintos supervisores, y el alto tiempo invertido en consolidar y entregar informes a sus clientes.
 
----
-
 #### 3. Profesionales independientes del sector construcción
 
 **Perfil general**
@@ -84,8 +78,6 @@ Ingenieros, arquitectos o técnicos que ejercen de manera independiente labores 
 - Son altamente dependientes del móvil para coordinar su trabajo y buscan soluciones de bajo costo operativo que les permitan profesionalizar su servicio.
 - Su principal pain point es la gestión dispersa de su documentación y la falta de herramientas para entregar reportes estandarizados y profesionales a sus clientes.
 
----
-
 #### Insights transversales
 
 **Infraestructura móvil disponible.** En Colombia los accesos de internet móvil alcanzaron los 44,9 millones en 2023, con el 89,8% correspondiente a tecnología 4G, confirmando que los usuarios objetivo cuentan con la conectividad necesaria para adoptar AutoCon.
@@ -93,8 +85,6 @@ Ingenieros, arquitectos o técnicos que ejercen de manera independiente labores 
 **Obligatoriedad normativa como motor de adopción.** La Ley 1796 de 2016 y el NSR-10 crean una demanda estructural de herramientas de registro documental que AutoCon puede cubrir directamente, dado que el cumplimiento no es opcional para ninguno de los tres perfiles.
 
 **Resistencia al cambio como principal barrera.** El público objetivo lleva años trabajando con formatos físicos y Excel. La interfaz de AutoCon debe demostrar valor desde el primer uso, priorizando la simplicidad sobre la riqueza funcional en las primeras versiones.
-
----
 
 **Referencias**
 
