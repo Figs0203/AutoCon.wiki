@@ -39,6 +39,69 @@ Dentro de este mercado se pueden identificar algunos segmentos principales:
 Cada uno de estos segmentos comparte la necesidad de **registrar información técnica en campo, mantener trazabilidad de los procesos de inspección y acceder a los datos de forma rápida y organizada**.
  
 ### Clientes Objetivo
+
+AutoCon está diseñado para atender las necesidades de tres perfiles de clientes diferenciados dentro del sector de la construcción en Colombia.
+
+---
+
+#### 1. Supervisores técnicos e inspectores de campo
+
+**Perfil general**
+
+Son ingenieros civiles, arquitectos o profesionales afines encargados de verificar en obra el cumplimiento de diseños estructurales y normativa vigente. La Ley 1796 de 2016 establece que todas las edificaciones cuyo predio permita superar los 2.000 m² de área construida deben someterse a supervisión técnica independiente, convirtiendo a este perfil en un actor obligatorio dentro de una gran cantidad de proyectos en el país. Adicionalmente, el NSR-10 exige que el supervisor técnico mantenga actualizado un registro escrito de todas las labores realizadas, lo que representa una carga documental significativa en su día a día.
+
+**Comportamientos y pain points**
+
+- Trabajan en campo con conectividad irregular, por lo que requieren herramientas móviles intuitivas que no aumenten la fricción en su flujo de trabajo.
+- Están habituados al papel y a Excel, lo que implica una curva de adopción que debe minimizarse con una interfaz clara y simple.
+- Tienen alta aversión al riesgo legal: cualquier herramienta que mejore la trazabilidad de sus actuaciones profesionales se percibe como un beneficio directo.
+- Su principal pain point es tener que transcribir en oficina la información recolectada en campo, generando reprocesos y riesgo de pérdida documental.
+
+---
+
+#### 2. Empresas de interventoría y supervisión técnica (dirección)
+
+**Perfil general**
+
+Son las organizaciones que gestionan a los supervisores técnicos. En el caso de TIP Interventoría de Proyectos —cliente directo de AutoCon— las socias y la dirección cumplen el rol de supervisoras administrativas del trabajo de campo. Operan dentro de un sector que cuenta con más de 7.000 empresas registradas en Colombia y representa el 4,3% del PIB nacional, donde la digitalización ya es una ventaja competitiva concreta.
+
+**Comportamientos y pain points**
+
+- Necesitan visibilidad en tiempo real sobre el avance de los proyectos y los formularios diligenciados.
+- Valoran la centralización de la información: un único sistema que consolide los registros de todos sus proyectos, eliminando archivos dispersos en correos y carpetas locales.
+- Su principal pain point es la inconsistencia en la calidad de los registros generados por distintos supervisores, y el alto tiempo invertido en consolidar y entregar informes a sus clientes.
+
+---
+
+#### 3. Profesionales independientes del sector construcción
+
+**Perfil general**
+
+Ingenieros, arquitectos o técnicos que ejercen de manera independiente labores de supervisión o interventoría, gestionando por su propia cuenta toda su documentación técnica.
+
+**Comportamientos y pain points**
+
+- Son altamente dependientes del móvil para coordinar su trabajo y buscan soluciones de bajo costo operativo que les permitan profesionalizar su servicio.
+- Su principal pain point es la gestión dispersa de su documentación y la falta de herramientas para entregar reportes estandarizados y profesionales a sus clientes.
+
+---
+
+#### Insights transversales
+
+**Infraestructura móvil disponible.** En Colombia los accesos de internet móvil alcanzaron los 44,9 millones en 2023, con el 89,8% correspondiente a tecnología 4G, confirmando que los usuarios objetivo cuentan con la conectividad necesaria para adoptar AutoCon.
+
+**Obligatoriedad normativa como motor de adopción.** La Ley 1796 de 2016 y el NSR-10 crean una demanda estructural de herramientas de registro documental que AutoCon puede cubrir directamente, dado que el cumplimiento no es opcional para ninguno de los tres perfiles.
+
+**Resistencia al cambio como principal barrera.** El público objetivo lleva años trabajando con formatos físicos y Excel. La interfaz de AutoCon debe demostrar valor desde el primer uso, priorizando la simplicidad sobre la riqueza funcional en las primeras versiones.
+
+---
+
+**Referencias**
+
+- Ley 1796 de 2016 – Función Pública Colombia: https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=78234
+- NSR-10 Título I – Supervisión Técnica: https://www.idrd.gov.co/sites/default/files/documentos/Construcciones/9titulo-i-nsr-100.pdf
+- BBVA Research – Estructura del sector construcción Colombia (2024): https://www.bbvaresearch.com/publicaciones/colombia-detras-del-andamio-la-estructura-del-sector-de-la-construccion-en-colombia/
+- CRC – Informe servicios móviles Colombia 2023: https://www.portafolio.co/tecnologia/colombia-registro-96-7-millones-de-lineas-de-servicios-moviles-en-2023-605591
  
 ---
  
