@@ -6,9 +6,9 @@
  
 ### Misión y Visión
 
-**Misión:** Garantizar el cumplimiento normativo, presupuestal y cronológico de los proyectos de nuestros clientes, mediante la supervisión e interventoría técnica y administrativa, controlando y evaluando los procesos constructivos para evitar reprocesos, sobrecostos y retrasos, y consolidarnos como un aliado estratégico confiable.
+**Misión:** Garantizar el cumplimiento normativo de los proyectos de nuestros clientes, mediante la supervisión e interventoría técnica, controlando y evaluando los procesos constructivos para evitar reprocesos, sobrecostos y retrasos, y consolidarnos como un aliado estratégico confiable.
 
-**Visión:** Ser una empresa referente en supervisión e interventoría técnica y administrativa en Medellín y la región, reconocida por la confianza de sus clientes, la eficiencia en sus procesos y la capacidad de aportar soluciones innovadoras que garanticen obras de calidad y proyectos exitosos.
+**Visión:** Ser una empresa referente en supervisión e interventoría técnica en Medellín y la región, reconocida por la confianza de sus clientes, la eficiencia en sus procesos y la capacidad de aportar soluciones innovadoras que garanticen obras de calidad y proyectos exitosos.
  
 ---
  
