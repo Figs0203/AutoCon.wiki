@@ -98,13 +98,33 @@ Ingenieros, arquitectos o técnicos que ejercen de manera independiente labores 
 - CRC – Informe servicios móviles Colombia 2023: https://www.portafolio.co/tecnologia/colombia-registro-96-7-millones-de-lineas-de-servicios-moviles-en-2023-605591
  
 ---
- 
-## Sección 3: Producto o Servicio 
- 
-| **Categoría** | **Contenido** |
-|---|---|
-| **Descripción del Producto / Servicio** | **Funcionalidades Core** | **AutoCon** es una plataforma digital diseñada para la gestión eficiente de formatos técnicos en construcción. El sistema permite digitalizar la toma de datos en campo mediante una arquitectura robusta que incluye: <br><br> • **Gestión Inteligente:** Clasificación de formularios por categorías técnicas para un acceso rápido y organizado. <br> • **Control Total (CRUD):** Capacidad de crear, visualizar, editar y eliminar registros diligenciados por el usuario. <br> • **Seguridad y Acceso:** Sistema de autenticación (Login/Registro) con persistencia de datos garantizada en la nube. <br> • **Operatividad:** Interfaz optimizada para el diligenciamiento ágil de inspecciones, eliminando el uso de archivos locales dispersos. |
-| **Propuesta de Valor** | AutoCon ofrece una solución digital especializada para el sector de la construcción que permite transformar el uso de archivos en Excel en un sistema móvil ágil, seguro y centralizado para el diligenciamiento de formularios en campo. <br> A diferencia de herramientas genéricas, la aplicación está diseñada específicamente para procesos de supervisión técnica e interventoría, adaptándose a las necesidades reales del trabajo en obra y a la normativa del sector. Esto garantiza que los usuarios trabajen con formatos adecuados, sin necesidad de adaptar herramientas que no fueron pensadas para este contexto. <br> El sistema permite registrar información directamente desde dispositivos móviles mediante formularios estructurados, almacenar los datos en la nube y generar reportes en formato PDF de manera automática. De esta forma, se reducen tiempos operativos, se eliminan reprocesos y se mejora la eficiencia en la gestión de la información. <br> Además, AutoCon centraliza todos los datos en un único sistema, permitiendo el acceso en tiempo real por parte de los administradores. Esto facilita la supervisión de proyectos, mejora la toma de decisiones y asegura una mayor trazabilidad de las inspecciones realizadas en campo. <br><br> **Beneficios clave para el cliente:**<br> **Digitalización estructurada de la información:** Permite reemplazar archivos en Excel dispersos por un sistema organizado y estandarizado, facilitando la gestión, consulta y control de los datos en un solo lugar. <br><br> **Ahorro de tiempo en el diligenciamiento y gestión:** Los formularios dinámicos agilizan el trabajo en campo, evitando tareas manuales como la transcripción o consolidación de información. <br><br> **Disminución de errores humanos:** La validación de datos y el uso de campos obligatorios reducen inconsistencias, mejorando la calidad y confiabilidad de la información registrada. <br><br> **Acceso centralizado y en tiempo real:** Los usuarios pueden consultar la información inmediatamente después de ser registrada, sin depender del envío manual de archivos. <br><br> **Adaptación al sector de la construcción:** La solución está diseñada específicamente para procesos de supervisión técnica, lo que la hace más eficiente y fácil de usar que herramientas genéricas. <br><br> **Mejora en la trazabilidad y control de inspecciones:** Cada registro queda asociado a información clave como usuario, fecha y estado, permitiendo un seguimiento detallado y facilitando auditorías. |
+Categoría,Contenido
+
+Descripción del Producto / Servicio,"Funcionalidades Core
+
+AutoCon es una plataforma digital diseñada para la gestión eficiente de formatos técnicos en construcción. El sistema permite digitalizar la toma de datos en campo mediante una arquitectura robusta que incluye:
+
+• Gestión Inteligente: Clasificación de formularios por categorías técnicas para un acceso rápido y organizado.
+• Control Total (CRUD): Capacidad de crear, visualizar, editar y eliminar registros diligenciados por el usuario.
+• Seguridad y Acceso: Sistema de autenticación (Login/Registro) con persistencia de datos garantizada en la nube.
+• Operatividad: Interfaz optimizada para el diligenciamiento ágil de inspecciones, eliminando el uso de archivos locales dispersos."
+
+Propuesta de Valor,"AutoCon ofrece una solución digital especializada para el sector de la construcción que permite transformar el uso de archivos en Excel en un sistema móvil ágil, seguro y centralizado para el diligenciamiento de formularios en campo.
+
+A diferencia de herramientas genéricas, la aplicación está diseñada específicamente para procesos de supervisión técnica e interventoría, adaptándose a las necesidades reales del trabajo en obra y a la normativa del sector. Esto garantiza que los usuarios trabajen con formatos adecuados, sin necesidad de adaptar herramientas que no fueron pensadas para este contexto.
+
+El sistema permite registrar información directamente desde dispositivos móviles mediante formularios estructurados, almacenar los datos en la nube y generar reportes en formato PDF de manera automática. De esta forma, se reducen tiempos operativos, se eliminan reprocesos y se mejora la eficiencia en la gestión de la información.
+
+Además, AutoCon centraliza todos los datos en un único sistema, permitiendo el acceso en tiempo real por parte de los administradores. Esto facilita la supervisión de proyectos, mejora la toma de decisiones y asegura una mayor trazabilidad de las inspecciones realizadas en campo.
+
+Beneficios clave para el cliente:
+
+• Digitalización estructurada de la información: Permite reemplazar archivos en Excel dispersos por un sistema organizado y estandarizado, facilitando la gestión, consulta y control de los datos en un solo lugar.
+• Ahorro de tiempo en el diligenciamiento y gestión: Los formularios dinámicos agilizan el trabajo en campo, evitando tareas manuales como la transcripción o consolidación de información.
+• Disminución de errores humanos: La validación de datos y el uso de campos obligatorios reducen inconsistencias, mejorando la calidad y confiabilidad de la información registrada.
+• Acceso centralizado y en tiempo real: Los usuarios pueden consultar la información inmediatamente después de ser registrada, sin depender del envío manual de archivos.
+• Adaptación al sector de la construcción: La solución está diseñada específicamente para procesos de supervisión técnica, lo que la hace más eficiente y fácil de usar que herramientas genéricas.
+• Mejora en la trazabilidad y control de inspecciones: Cada registro queda asociado a información clave como usuario, fecha y estado, permitiendo un seguimiento detallado y facilitando auditorías."
 ---
  
 ## Sección 4: Diseño de Casos de Pruebas Funcionales
