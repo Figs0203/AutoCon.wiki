@@ -98,7 +98,7 @@ Ingenieros, arquitectos o técnicos que ejercen de manera independiente labores 
 - CRC – Informe servicios móviles Colombia 2023: https://www.portafolio.co/tecnologia/colombia-registro-96-7-millones-de-lineas-de-servicios-moviles-en-2023-605591
  
 ---
-##Sección 3: Producto y Servicio
+## Sección 3: Producto y Servicio
 
 | **Categoría** | **Contenido** |
 |--------------|--------------|
