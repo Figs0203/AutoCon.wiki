@@ -3,6 +3,8 @@
 ## Sección 1: Descripción del Negocio
  
 ### Descripción del Negocio
+
+La empresa TIP Interventoría de Proyectos enfrenta dificultades en la gestión de la información generada durante la supervisión técnica, debido al uso de formatos manuales y procesos no integrados, lo que limita la trazabilidad y confiabilidad de los registros. Esta situación puede generar inconsistencias, pérdida de información y demoras en la toma de decisiones. La solución propuesta, mediante una aplicación móvil para el diligenciamiento y almacenamiento digital de formatos, busca centralizar la información, garantizar su disponibilidad en tiempo real y fortalecer la trazabilidad y confiabilidad de los datos, alineándose con los estándares de control y calidad que requiere la empresa.
  
 ### Misión y Visión
 
