@@ -109,6 +109,8 @@ Ingenieros, arquitectos o técnicos que ejercen de manera independiente labores 
 ---
  
 ## Sección 4: Diseño de Casos de Pruebas Funcionales
+
+Para toda esta seccion redirigase al backlog del proyecto (https://github.com/users/Figs0203/projects/7)
  
 ### 1. Casos de Pruebas
  
