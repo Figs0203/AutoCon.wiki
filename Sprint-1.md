@@ -215,5 +215,5 @@ A diferencia de estrategias más complejas como **GitFlow**, este modelo nos per
  
 | **Categoría** | **Criterios de Evaluación** |
 |---|---|
-| **Cumplimiento Funcional** | - ¿Las historias de usuario planeadas para el **Sprint 1** fueron implementadas correctamente en el MVP? |
-| **Gestión Técnica del Desarrollo** | - ¿Se usaron adecuadamente las herramientas de desarrollo como Git? <br> - ¿El repositorio contiene todo el código correspondiente al MVP? |
+| **Cumplimiento Funcional** | - [Link al backlog](https://github.com/users/Figs0203/projects/7/views/1) |
+| **Gestión Técnica del Desarrollo** | - [Link al código](https://github.com/Figs0203/AutoCon) |
