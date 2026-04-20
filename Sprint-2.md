@@ -6,7 +6,8 @@
 
 | RUBROS | UNIDAD | COSTO UNITARIO | CANTIDAD | SUBTOTAL |
 | --- | --- | --- | --- | --- |
-| PERSONAL | List all new or modified files |
-| EQUIPOS | Show file differences that haven't been staged |
-| EQUIPOS | Show file differences that haven't been staged |
-| EQUIPOS | Show file differences that haven't been staged |
+| PERSONAL | Desarrolladores: <br> Tester: <br> Project Manager: |Desarrolladores: <br> Tester: <br> Project Manager: | Desarrolladores: <br> Tester: <br> Project Manager: | |
+| EQUIPOS | Portátiles/Computadores: $110.000 COP |
+| LICENCIAS ACTIVOS DIGITALES | Show file differences that haven't been staged |
+| REGISTRO DE PROPIEDAD INTELECTUAL| Show file differences that haven't been staged |
+| TRANSPORTE | Show file differences that haven't been staged |
