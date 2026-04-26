@@ -2,15 +2,42 @@
 
 ## Sección 4 
 
-### Presupuestos Pre-Operación
+## Presupuesto Pre-Operación
 
-| RUBROS | UNIDAD | COSTO UNITARIO | CANTIDAD | SUBTOTAL |
-| --- | --- | --- | --- | --- |
-| PERSONAL | Desarrolladores: <br> Tester: <br> Project Manager: |Desarrolladores: <br> Tester: <br> Project Manager: | Desarrolladores: <br> Tester: <br> Project Manager: | |
-| EQUIPOS | Portátiles/Computadores: $110.000 COP |
-| LICENCIAS ACTIVOS DIGITALES | Show file differences that haven't been staged |
-| REGISTRO DE PROPIEDAD INTELECTUAL| Show file differences that haven't been staged |
-| TRANSPORTE | Show file differences that haven't been staged |
+**Duración:** 5 meses  
+
+### Dedicación mensual
+- Desarrolladores: 16 h/mes c/u  
+- Tester: 8 h/mes  
+- Project Manager: 6 h/mes  
+
+Se tomo en cuenta una inversión de **16 horas al mes por parte de los Desarrolladores**, **8 horas al mes por parte del Tester** y **6 horas al mes por parte del Project Manager**
+* Valor Desarrollador Junior: $35.000 COP/hora **$560.000 COP/mes**
+* Valor Tester: 40.000/hora **$320.000 COP/mes**
+* Valor Project Manager: 60.000/hora **$360.000 COP/mes**
+
+Se tomo un valor promedio de un portátil en el mercado por $3.500.000 COP con una vida útil de 3 años, aprox. $97.500 COP/mes (730 horas). Teniendo en cuenta una inversión promedio de 20 horas mensuales se cobra $3.000 COP/mes
+
+###  Presupuesto Pre-Operación
+
+| RUBRO    | UNIDAD              | COSTO UNITARIO (COP) | CANTIDAD | SUBTOTAL (COP) | TOTAL 5 MESES (COP) |
+|----------|--------------------|---------------------|----------|----------------|---------------|
+| PERSONAL | Desarrollador      | $560.000 / mes      | 3        | $1.680.000     | $8.400.000    |
+| PERSONAL | Tester             | $320.000 / mes      | 1        | $320.000       | $1.600.000    |
+| PERSONAL | Project Manager    | $360.000 / mes      | 1        | $360.000       | $1.800.000    |
+| EQUIPOS  | Computador         | $3.000 / mes       | 5        | $15.000       | $75.000    |
+| LICENCIAS| Herramientas varias| Por definir         | -        | -              |
+| LEGAL    | Propiedad intelectual | Por definir     | -        | -              |
+| OTROS    | Transporte         | Por definir         | -        | -              |
+
+
+Para elaborar este presupuesto tomamos en cuenta las siguientes cifras:
+
+DURACIÓN:
+
+Se estima una duración de 5 meses.
+
+
 
 ## Sección 6
 
