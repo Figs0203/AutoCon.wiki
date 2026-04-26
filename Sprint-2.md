@@ -14,6 +14,11 @@
 
 ## Sección 6
 
+###  Protocolo Pruebas de Usabilidad
+
+
+## Sección 7
+
 ###  Pruebas Automáticas de Software
 
 ## a) HU 04 - Anexar imágenes a los formularios
@@ -32,7 +37,7 @@
 
 ---
 
-## HU-14 - Guardar automáticamente progreso del formulario
+## b) HU-14 - Guardar automáticamente progreso del formulario
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|--------------|
@@ -46,7 +51,7 @@
 
 ---
 
-## HU-07 - Renombrar formulario
+## c) HU-07 - Renombrar formulario
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|--------------|
