@@ -32,14 +32,29 @@ Se tomo un valor promedio de un portátil en el mercado por $3.500.000 COP con u
 
 ### Costos Fijos (mensuales)
 
+Para estos costos fijos tomamos en cuenta que las cuentas de tienda para Apple developer es de aprox. $370.000 COP anuales ( aprox. $33.000 COP / mes ) para Google Play es pago único de $100.000 COP, diferido a 2 años ($4.200 COP / mes). Para el rubro de infraestructura tome en cuenta estos datos:
+
+<img width="605" height="670" alt="image" src="https://github.com/user-attachments/assets/d66645aa-f08c-4a27-ab2f-76c72d7ece9c" />
+
 | Rubro                        | Valor mensual (COP) | Notas |
 |-----------------------------|--------------------|------|
-| Mantenimiento software      | $500.000           | Dev parcial (soporte + bugs básicos) |
+| Mantenimiento software      | $400.000           | Dev parcial (soporte + bugs básicos) |
 | Infraestructura base        | $150.000           | Instancia bajo demanda AWS |
 | Herramientas                | $80.000            | GitHub, Figma, etc. |
 | Soporte / servicio cliente  | $200.000           | Bajo volumen, parcial |
-| Cuentas tiendas (prorrateo) | $35.000            | Apple + Google |
-| **Total Costos Fijos**      | **$865.000**       | |
+| Cuentas tiendas (prorrateo) | $37.200            | Apple + Google |
+| **Total Costos Fijos**      | **$867.000**       | |
+
+### Costos Variables (por usuario)
+
+| Rubro                          | Valor por usuario (COP) | Notas |
+|--------------------------------|------------------------|------|
+| Uso de infraestructura         | $1.000                 | CPU + requests |
+| Almacenamiento de imágenes     | $500                   | Depende de volumen |
+| Transferencia de datos         | $500                   | Descargas / uploads |
+| Soporte por usuario            | $1.000                 | Muy básico |
+| **Total variable / usuario**   | **$3.000**             | |
+
 
 
 
@@ -65,10 +80,6 @@ Se tomo un valor promedio de un portátil en el mercado por $3.500.000 COP con u
 
 
 ### Evidencia
-Las pruebas implementadas se encuentran en el archivo [tests/test_imagenes.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part/autocon-server/formats/tests/test_imagenes.py).
-
-<img width="1578" height="315" alt="image" src="https://github.com/user-attachments/assets/90c1cf3e-9dd0-40b1-8140-c2547b059dbb" />
-
 
 ---
 
@@ -83,10 +94,8 @@ Las pruebas implementadas se encuentran en el archivo [tests/test_imagenes.py](h
 
 
 ### Evidencia
-Las pruebas implementadas se encuentran en el archivo [tests/test_autoguardado.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part/autocon-server/formats/tests/test_autoguardado.py).
 
-<img width="1340" height="297" alt="image" src="https://github.com/user-attachments/assets/c9c72694-7874-41aa-8d17-596da231867e" />
-
+---
 
 ## c) HU-07 - Renombrar formulario
 
@@ -99,39 +108,5 @@ Las pruebas implementadas se encuentran en el archivo [tests/test_autoguardado.p
 
 
 ### Evidencia
-Las pruebas implementadas se encuentran en el archivo []().
-
-
 
 ---
-
-## d) HU-15 Continuar formulario desde el último punto guardado
-
-| Funcionalidad | Tipo de Prueba | Justificación |
-|--------------|---------------|--------------|
-| Guardado de formulario como borrador  [CP09](https://github.com/Figs0203/AutoCon/issues/35)| Unitarias y Escenarios (Happy path) | Se valida la lógica de persistencia del estado del formulario en backend, asegurando que los datos parciales se almacenan correctamente con estado pending sin requerir completitud total |
-| Validación de restricciones al guardar borrador [CP09](https://github.com/Figs0203/AutoCon/issues/35) | Unitarias (Flujo Alternativo) | Se valida que el sistema rechace intentos de guardado cuando los datos mínimos requeridos no están presentes, asegurando consistencia del modelo de datos |
-| Recuperación de formulario en estado pendiente [CP17](https://github.com/users/Figs0203/projects/7/views/1?pane=issue&itemId=168653129&issue=Figs0203%7CAutoCon%7C45) | Integración (Happy path) | Se valida la interacción entre la capa de API y la base de datos para reconstruir el estado previo del formulario sin pérdida de información. |
-| Reanudación de formulario con datos persistidos [CP17](https://github.com/users/Figs0203/projects/7/views/1?pane=issue&itemId=168653129&issue=Figs0203%7CAutoCon%7C45) | Escenarios (Happy Path) | Se valida que el usuario pueda continuar exactamente desde el último estado guardado sin reinicialización de campos. |
-
-
-### Evidencia
-Las pruebas implementadas se encuentran en el archivo []().
-
-<img width="1565" height="273" alt="image" src="https://github.com/user-attachments/assets/f4cdbfb0-cd16-4ef4-a76d-c92403d95c94" />
-
----
-
-## e) HU-02 Inicio de sesión
-
-| Funcionalidad | Tipo de Prueba | Justificación |
-|--------------|---------------|---------------|
-| Inicio de sesión exitoso [CP06](https://github.com/users/Figs0203/projects/7/views/1?pane=issue&itemId=167813592&issue=Figs0203%7CAutoCon%7C29) | Escenarios (Happy Path) | Se valida el flujo correcto de autenticación cuando el usuario ingresa credenciales válidas y el sistema permite acceso a la aplicación. |
-| Mantenimiento de sesión activa | Integración (Happy Path) | Se valida que el sistema mantenga la autenticación del usuario durante la navegación sin cierre de sesión. |
-| Validación de campos vacíos | Unitarias (Flujo Alternativo) | Se asegura que el sistema bloquee el login si el usuario no ingresa correo o contraseña. |
-| Credenciales inválidas [CP16](https://github.com/users/Figs0203/projects/7/views/1?pane=issue&itemId=168647067&issue=Figs0203%7CAutoCon%7C44) | Escenarios (Flujo Alternativo) | Se valida que el sistema rechace accesos con credenciales incorrectas y muestre mensaje de error adecuado. |
-
-### Evidencia
-
-Las pruebas implementadas se encuentran en el archivo []().
-<img width="1628" height="300" alt="image" src="https://github.com/user-attachments/assets/b63bccc5-444a-46b3-a81e-85fff1d80b1a" />
