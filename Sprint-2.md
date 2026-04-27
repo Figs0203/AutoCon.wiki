@@ -101,3 +101,29 @@ Las pruebas implementadas se encuentran en el archivo [tests/test_autoguardado.p
 ### Evidencia
 
 ---
+
+## d) HU-15 Continuar formulario desde el último punto guardado
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Guardado de formulario como borrador  [CP09](https://github.com/Figs0203/AutoCon/issues/35)| Unitarias y Escenarios (Happy path) | Se valida la lógica de persistencia del estado del formulario en backend, asegurando que los datos parciales se almacenan correctamente con estado pending sin requerir completitud total |
+| Validación de restricciones al guardar borrador [CP09](https://github.com/Figs0203/AutoCon/issues/35) | Unitarias (Flujo Alternativo) | Se valida que el sistema rechace intentos de guardado cuando los datos mínimos requeridos no están presentes, asegurando consistencia del modelo de datos |
+| Recuperación de formulario en estado pendiente [CP17](https://github.com/users/Figs0203/projects/7/views/1?pane=issue&itemId=168653129&issue=Figs0203%7CAutoCon%7C45) | Integración (Happy path) | Se valida la interacción entre la capa de API y la base de datos para reconstruir el estado previo del formulario sin pérdida de información. |
+| Reanudación de formulario con datos persistidos [CP17](https://github.com/users/Figs0203/projects/7/views/1?pane=issue&itemId=168653129&issue=Figs0203%7CAutoCon%7C45) | Escenarios (Happy Path) | Se valida que el usuario pueda continuar exactamente desde el último estado guardado sin reinicialización de campos. |
+
+
+### Evidencia
+
+---
+
+## e) HU-02 Inicio de sesión
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+|  | Integración (Happy Path) | Se valida que el nombre pueda asignarse correctamente antes de persistir el formulario. |
+| Editar nombre después de guardar | Integración (Happy Path) | Se verifica la actualización del nombre en la base de datos. |
+| Validación de nombre inválido | Unitarias (Flujo Alternativo) | Permite validar reglas de negocio como longitud y caracteres. |
+| Visualización en la lista de formularios [CP22](https://github.com/users/Figs0203/projects/7/views/1?pane=issue&itemId=180447615&issue=Figs0203%7CAutoCon%7C51)| E2E (Flujo Alternativo/Validación) | Se valida que el cambio se refleje correctamente en el sistema completo. |
+
+
+### Evidencia
