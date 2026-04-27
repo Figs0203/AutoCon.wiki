@@ -99,6 +99,9 @@ Las pruebas implementadas se encuentran en el archivo [tests/test_autoguardado.p
 
 
 ### Evidencia
+Las pruebas implementadas se encuentran en el archivo []().
+
+
 
 ---
 
@@ -113,17 +116,22 @@ Las pruebas implementadas se encuentran en el archivo [tests/test_autoguardado.p
 
 
 ### Evidencia
+Las pruebas implementadas se encuentran en el archivo []().
+
+<img width="1565" height="273" alt="image" src="https://github.com/user-attachments/assets/f4cdbfb0-cd16-4ef4-a76d-c92403d95c94" />
 
 ---
 
 ## e) HU-02 Inicio de sesión
 
 | Funcionalidad | Tipo de Prueba | Justificación |
-|--------------|---------------|--------------|
-|  | Integración (Happy Path) | Se valida que el nombre pueda asignarse correctamente antes de persistir el formulario. |
-| Editar nombre después de guardar | Integración (Happy Path) | Se verifica la actualización del nombre en la base de datos. |
-| Validación de nombre inválido | Unitarias (Flujo Alternativo) | Permite validar reglas de negocio como longitud y caracteres. |
-| Visualización en la lista de formularios [CP22](https://github.com/users/Figs0203/projects/7/views/1?pane=issue&itemId=180447615&issue=Figs0203%7CAutoCon%7C51)| E2E (Flujo Alternativo/Validación) | Se valida que el cambio se refleje correctamente en el sistema completo. |
-
+|--------------|---------------|---------------|
+| Inicio de sesión exitoso [CP06](https://github.com/users/Figs0203/projects/7/views/1?pane=issue&itemId=167813592&issue=Figs0203%7CAutoCon%7C29) | Escenarios (Happy Path) | Se valida el flujo correcto de autenticación cuando el usuario ingresa credenciales válidas y el sistema permite acceso a la aplicación. |
+| Mantenimiento de sesión activa | Integración (Happy Path) | Se valida que el sistema mantenga la autenticación del usuario durante la navegación sin cierre de sesión. |
+| Validación de campos vacíos | Unitarias (Flujo Alternativo) | Se asegura que el sistema bloquee el login si el usuario no ingresa correo o contraseña. |
+| Credenciales inválidas [CP16](https://github.com/users/Figs0203/projects/7/views/1?pane=issue&itemId=168647067&issue=Figs0203%7CAutoCon%7C44) | Escenarios (Flujo Alternativo) | Se valida que el sistema rechace accesos con credenciales incorrectas y muestre mensaje de error adecuado. |
 
 ### Evidencia
+
+Las pruebas implementadas se encuentran en el archivo []().
+<img width="1628" height="30o" alt="image" src="https://github.com/user-attachments/assets/b63bccc5-444a-46b3-a81e-85fff1d80b1a" />
