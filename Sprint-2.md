@@ -13,7 +13,7 @@
 
 Se tomo en cuenta una inversión de **16 horas al mes por parte de los Desarrolladores**, **8 horas al mes por parte del Tester** y **6 horas al mes por parte del Project Manager**
 * Valor Desarrollador Junior: $35.000 COP/hora **$560.000 COP/mes**
-* Valor Tester: 40.000/hora **$320.000 COP/mes**
+* Valor Tester (Automatización): 50.000/hora **$400.000 COP/mes**
 * Valor Project Manager: 60.000/hora **$360.000 COP/mes**
 
 Se tomo un valor promedio de un portátil en el mercado por $3.500.000 COP con una vida útil de 3 años, aprox. $97.500 COP/mes (730 horas). Teniendo en cuenta una inversión promedio de 20 horas mensuales se cobra $3.000 COP/mes
@@ -23,19 +23,23 @@ Se tomo un valor promedio de un portátil en el mercado por $3.500.000 COP con u
 | RUBRO    | UNIDAD              | COSTO UNITARIO (COP) | CANTIDAD | SUBTOTAL (COP) | TOTAL 5 MESES (COP) |
 |----------|--------------------|---------------------|----------|----------------|---------------|
 | PERSONAL | Desarrollador      | $560.000 / mes      | 3        | $1.680.000     | $8.400.000    |
-| PERSONAL | Tester             | $320.000 / mes      | 1        | $320.000       | $1.600.000    |
+| PERSONAL | Tester (Automatización)             | $400.000 / mes      | 1        | $400.000       | $2.000.000    |
 | PERSONAL | Project Manager    | $360.000 / mes      | 1        | $360.000       | $1.800.000    |
 | EQUIPOS  | Computador         | $3.000 / mes       | 5        | $15.000       | $75.000    |
 | LICENCIAS| Copilot Studio| $107.657 / mes         | 3        | $322.971              | $1.614.855 |
 | LEGAL    | Propiedad intelectual | $0    | 1        | $0              | $0 |
+|  |      |    |     |  TOTAL  |    $13.889.855 |
 
+### Costos Fijos (mensuales)
 
-
-Para elaborar este presupuesto tomamos en cuenta las siguientes cifras:
-
-DURACIÓN:
-
-Se estima una duración de 5 meses.
+| Rubro                        | Valor mensual (COP) | Notas |
+|-----------------------------|--------------------|------|
+| Mantenimiento software      | $500.000           | Dev parcial (soporte + bugs básicos) |
+| Infraestructura base        | $150.000           | Instancia bajo demanda AWS |
+| Herramientas                | $80.000            | GitHub, Figma, etc. |
+| Soporte / servicio cliente  | $200.000           | Bajo volumen, parcial |
+| Cuentas tiendas (prorrateo) | $35.000            | Apple + Google |
+| **Total Costos Fijos**      | **$865.000**       | |
 
 
 
