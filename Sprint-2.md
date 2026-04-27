@@ -26,9 +26,9 @@ Se tomo un valor promedio de un portátil en el mercado por $3.500.000 COP con u
 | PERSONAL | Tester             | $320.000 / mes      | 1        | $320.000       | $1.600.000    |
 | PERSONAL | Project Manager    | $360.000 / mes      | 1        | $360.000       | $1.800.000    |
 | EQUIPOS  | Computador         | $3.000 / mes       | 5        | $15.000       | $75.000    |
-| LICENCIAS| Herramientas varias| Por definir         | -        | -              |
-| LEGAL    | Propiedad intelectual | Por definir     | -        | -              |
-| OTROS    | Transporte         | Por definir         | -        | -              |
+| LICENCIAS| Copilot Studio| $107.657 / mes         | 3        | $322.971              | $1.614.855 |
+| LEGAL    | Propiedad intelectual | $0    | 1        | $0              | $0 |
+
 
 
 Para elaborar este presupuesto tomamos en cuenta las siguientes cifras:
