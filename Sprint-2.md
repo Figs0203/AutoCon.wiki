@@ -67,7 +67,7 @@ Se tomo un valor promedio de un portátil en el mercado por $3.500.000 COP con u
 ### Evidencia
 Las pruebas implementadas se encuentran en el archivo [tests/test_imagenes.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part/autocon-server/formats/tests/test_imagenes.py).
 
-<img width="1548" height="315" alt="image" src="https://github.com/user-attachments/assets/90c1cf3e-9dd0-40b1-8140-c2547b059dbb" />
+<img width="1578" height="315" alt="image" src="https://github.com/user-attachments/assets/90c1cf3e-9dd0-40b1-8140-c2547b059dbb" />
 
 
 ---
@@ -85,7 +85,7 @@ Las pruebas implementadas se encuentran en el archivo [tests/test_imagenes.py](h
 ### Evidencia
 Las pruebas implementadas se encuentran en el archivo [tests/test_autoguardado.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part/autocon-server/formats/tests/test_autoguardado.py).
 
-<img width="1340" height="295" alt="image" src="https://github.com/user-attachments/assets/c9c72694-7874-41aa-8d17-596da231867e" />
+<img width="1340" height="297" alt="image" src="https://github.com/user-attachments/assets/c9c72694-7874-41aa-8d17-596da231867e" />
 
 
 ## c) HU-07 - Renombrar formulario
