@@ -81,6 +81,10 @@ Para estos costos fijos tomamos en cuenta que las cuentas de tienda para Apple d
 
 ### Evidencia
 
+Las pruebas implementadas se encuentran en el archivo [tests/test_imagenes.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part/autocon-server/formats/tests/test_imagenes.py).
+
+<img width="1578" height="315" alt="image" src="https://github.com/user-attachments/assets/90c1cf3e-9dd0-40b1-8140-c2547b059dbb" />
+
 ---
 
 ## b) HU-14 - Guardar automáticamente progreso del formulario
@@ -95,6 +99,9 @@ Para estos costos fijos tomamos en cuenta que las cuentas de tienda para Apple d
 
 ### Evidencia
 
+Las pruebas implementadas se encuentran en el archivo [tests/test_autoguardado.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part/autocon-server/formats/tests/test_autoguardado.py).
+
+<img width="1340" height="297" alt="image" src="https://github.com/user-attachments/assets/c9c72694-7874-41aa-8d17-596da231867e" />
 ---
 
 ## c) HU-07 - Renombrar formulario
@@ -109,4 +116,34 @@ Para estos costos fijos tomamos en cuenta que las cuentas de tienda para Apple d
 
 ### Evidencia
 
+Las pruebas implementadas se encuentran en el archivo []().
+
+
 ---
+## d) HU-15 Continuar formulario desde el último punto guardado
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|--------------|
+| Guardado de formulario como borrador  [CP09](https://github.com/Figs0203/AutoCon/issues/35)| Unitarias y Escenarios (Happy path) | Se valida la lógica de persistencia del estado del formulario en backend, asegurando que los datos parciales se almacenan correctamente con estado pending sin requerir completitud total |
+| Validación de restricciones al guardar borrador [CP09](https://github.com/Figs0203/AutoCon/issues/35) | Unitarias (Flujo Alternativo) | Se valida que el sistema rechace intentos de guardado cuando los datos mínimos requeridos no están presentes, asegurando consistencia del modelo de datos |
+| Recuperación de formulario en estado pendiente [CP17](https://github.com/users/Figs0203/projects/7/views/1?pane=issue&itemId=168653129&issue=Figs0203%7CAutoCon%7C45) | Integración (Happy path) | Se valida la interacción entre la capa de API y la base de datos para reconstruir el estado previo del formulario sin pérdida de información. |
+| Reanudación de formulario con datos persistidos [CP17](https://github.com/users/Figs0203/projects/7/views/1?pane=issue&itemId=168653129&issue=Figs0203%7CAutoCon%7C45) | Escenarios (Happy Path) | Se valida que el usuario pueda continuar exactamente desde el último estado guardado sin reinicialización de campos. |
+
+
+### Evidencia
+Las pruebas implementadas se encuentran en el archivo []().
+
+<img width="1565" height="273" alt="image" src="https://github.com/user-attachments/assets/f4cdbfb0-cd16-4ef4-a76d-c92403d95c94" />
+---
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|---------------|
+| Inicio de sesión exitoso [CP06](https://github.com/users/Figs0203/projects/7/views/1?pane=issue&itemId=167813592&issue=Figs0203%7CAutoCon%7C29) | Escenarios (Happy Path) | Se valida el flujo correcto de autenticación cuando el usuario ingresa credenciales válidas y el sistema permite acceso a la aplicación. |
+| Mantenimiento de sesión activa | Integración (Happy Path) | Se valida que el sistema mantenga la autenticación del usuario durante la navegación sin cierre de sesión. |
+| Validación de campos vacíos | Unitarias (Flujo Alternativo) | Se asegura que el sistema bloquee el login si el usuario no ingresa correo o contraseña. |
+| Credenciales inválidas [CP16](https://github.com/users/Figs0203/projects/7/views/1?pane=issue&itemId=168647067&issue=Figs0203%7CAutoCon%7C44) | Escenarios (Flujo Alternativo) | Se valida que el sistema rechace accesos con credenciales incorrectas y muestre mensaje de error adecuado. |
+
+### Evidencia
+
+Las pruebas implementadas se encuentran en el archivo []().
+<img width="1628" height="300" alt="image" src="https://github.com/user-attachments/assets/b63bccc5-444a-46b3-a81e-85fff1d80b1a" />
