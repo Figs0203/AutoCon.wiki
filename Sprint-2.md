@@ -184,3 +184,5 @@ Las pruebas implementadas se encuentran en el archivo []().
 ### Evidencia
 
 Las pruebas implementadas se encuentran en el archivo []().
+<img width="1764" height="331" alt="image" src="https://github.com/user-attachments/assets/e53e60cb-3158-4b6b-b04e-9775f56f2f4f" />
+
