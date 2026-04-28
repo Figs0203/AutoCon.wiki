@@ -148,5 +148,6 @@ Las pruebas implementadas se encuentran en el archivo [tests/test_ultimo_punto_g
 
 ### Evidencia
 
-Las pruebas implementadas se encuentran en el archivo [users/tests/autocon-server/users/tests/test_inicio_sesion.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part/autocon-server/users/tests/test_inicio_sesion.py).
+Las pruebas implementadas se encuentran en el archivo [users/tests/test_inicio_sesion.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part/autocon-server/users/tests/test_inicio_sesion.py).
+
 <img width="1628" height="300" alt="image" src="https://github.com/user-attachments/assets/b63bccc5-444a-46b3-a81e-85fff1d80b1a" />
