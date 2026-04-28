@@ -168,8 +168,10 @@ Las pruebas implementadas se encuentran en el archivo [users/tests/test_inicio_s
 
 ### Evidencia
 
-Las pruebas implementadas se encuentran en el archivo []().
 
+Las pruebas implementadas se encuentran en el archivo [users/tests/test_registro.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part/autocon-server/users/tests/test_registro.py).
+
+<img width="1768" height="321" alt="image" src="https://github.com/user-attachments/assets/e53e60cb-3158-4b6b-b04e-9775f56f2f4f" />
 ---
 
 ## g) HU-08 Eliminar formularios no usados
@@ -184,5 +186,5 @@ Las pruebas implementadas se encuentran en el archivo []().
 ### Evidencia
 
 Las pruebas implementadas se encuentran en el archivo []().
-<img width="1764" height="331" alt="image" src="https://github.com/user-attachments/assets/e53e60cb-3158-4b6b-b04e-9775f56f2f4f" />
+
 
