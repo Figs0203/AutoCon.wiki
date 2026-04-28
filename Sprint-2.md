@@ -86,6 +86,23 @@ Las pruebas implementadas se encuentran en el archivo [tests/test_imagenes.py](h
 <img width="1578" height="315" alt="image" src="https://github.com/user-attachments/assets/90c1cf3e-9dd0-40b1-8140-c2547b059dbb" />
 
 ---
+## b) HU-19 Generar reporte PDF
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|---------------|
+| Generación de PDF de formulario finalizado | Escenarios (Happy Path) | Se valida que el sistema genere correctamente un archivo PDF a partir de un formulario en estado ENVIADO, verificando la estructura del archivo (firma %PDF), los encabezados HTTP y el tiempo de respuesta menor a 5 segundos, cumpliendo requisitos funcionales y de rendimiento. |
+| Generación de PDF con datos imperfectos (firmas inválidas) | Integración (Happy Path) | Se verifica que el sistema tolere errores en datos opcionales como firmas en base64 inválido, generando el PDF sin fallar, lo que garantiza robustez ante inconsistencias en los datos. |
+| Generación de PDF para instancia inexistente | Unitarias (Flujo Alternativo) | Se valida que el sistema maneje correctamente la solicitud de un recurso inexistente, retornando un error controlado (404) sin afectar la estabilidad del sistema. |
+| Restricción de generación solo para formularios finalizados | Escenarios (Flujo Alternativo) | Se valida que el sistema permita generar PDF únicamente para formularios en estado ENVIADO, evitando la generación de documentos incompletos y garantizando consistencia en la información reportada. |
+| Inclusión de datos del usuario en el PDF | Integración (Flujo Alternativo) | Se verifica que el PDF generado incluya información del usuario responsable de la inspección, validando que el contenido del documento cumpla con los requisitos funcionales establecidos. |
+
+
+### Evidencia
+
+Las pruebas implementadas se encuentran en el archivo []().
+
+---
+
 
 ## b) HU-14 - Guardar automáticamente progreso del formulario
 
