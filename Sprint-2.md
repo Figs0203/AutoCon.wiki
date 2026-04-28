@@ -55,6 +55,79 @@ Para estos costos fijos tomamos en cuenta que las cuentas de tienda para Apple d
 | Soporte por usuario            | $1.000                 | Muy básico |
 | **Total variable / usuario**   | **$3.000**             | |
 
+## Riesgos
+
+###  Matriz de Riesgos
+
+| ID  | Riesgo | Descripción | 
+|-----|--------|-------------|
+| R1  | Falta de experiencia del equipo con tecnologías mobile | El equipo no domina frameworks o buenas prácticas mobile, lo que puede generar errores frecuentes y baja calidad del producto. |
+| R2  | Requisitos poco claros o cambiantes | La falta de definición o cambios constantes en los requerimientos generan retrabajo, retrasos y aumento de costos. |
+| R3  | UI/UX deficiente | Una mala experiencia de usuario puede dificultar el uso de la aplicación y reducir la adopción por parte de los usuarios. |
+| R4  | No considerar seguridad básica | No implementar medidas de seguridad mínimas puede exponer la aplicación a vulnerabilidades y riesgos de datos. |
+| R5  | Caídas del servidor | Fallas en la infraestructura pueden provocar interrupciones del servicio, afectando la disponibilidad de la aplicación. |
+| R6  | Mala gestión de imágenes (almacenamiento) | El almacenamiento desorganizado o sin control de imágenes puede generar uso excesivo de recursos y afectar el rendimiento. |
+| R7  | Costos de infraestructura mayores a lo esperado | Un mal cálculo o crecimiento inesperado del uso puede aumentar los costos operativos, afectando la viabilidad financiera. |
+| R8  | Bajo soporte al cliente | Una atención deficiente a los usuarios puede generar insatisfacción, quejas y pérdida de confianza en la aplicación. |
+| R10 | Saturación del servidor al crecer usuarios | El aumento de usuarios puede sobrecargar el servidor, causando lentitud o caídas del sistema. |
+| R12 | Problemas de compatibilidad mobile (iOS/Android) | Diferencias entre sistemas operativos pueden causar errores o mal funcionamiento en ciertos dispositivos. |
+| R13 | Falta de pruebas suficientes | La ausencia de pruebas adecuadas puede permitir que errores lleguen a producción, afectando la calidad del software. |
+| R14 | Falta de monitoreo/mantenimiento | No supervisar el sistema impide detectar fallas a tiempo, lo que puede agravar problemas operativos. |
+
+### Matriz de Probabilidad e Impacto
+
+
+###  Mitigación de Riesgos
+
+**R1 – Falta de experiencia del equipo con tecnologías mobile**
+
+Para mitigar este riesgo, se realizará una fase inicial de capacitación en las tecnologías seleccionadas, complementada con pruebas de concepto (PoC) y revisiones técnicas periódicas que permitan detectar errores tempranos y mejorar la calidad del desarrollo.
+
+**R2 – Requisitos poco claros o cambiantes**
+
+Se establecerá un proceso formal de levantamiento de requerimientos mediante historias de usuario y criterios de aceptación claros, junto con reuniones periódicas de validación con Product Owner para asegurar alineación y reducir retrabajos
+
+**R3 – UI/UX deficiente**
+
+Se diseñarán prototipos y _mockups_ antes del desarrollo, los cuales serán validados con usuarios potenciales. Además, se realizarán pruebas de usabilidad para ajustar la experiencia antes de su implementación final.
+
+**R4 – No considerar seguridad básica**
+
+Se implementarán medidas de seguridad esenciales como validación de entradas, autenticación segura y control de accesos, con el fin de reducir vulnerabilidades en la aplicación.
+
+**R5 – Caídas del servidor**
+
+Se configurarán mecanismos básicos de monitoreo, reinicio automático del servicio y copias de seguridad periódicas, además de un plan de recuperación que permita restaurar el sistema rápidamente ante fallos.
+
+**R6 – Mala gestión de imágenes (almacenamiento)**
+
+Se definirá una estructura organizada para el almacenamiento de imágenes, incluyendo **límites de tamaño** para evitar el crecimiento descontrolado del almacenamiento.
+
+**R7 – Costos de infraestructura mayores a lo esperado**
+
+Se realizará un monitoreo constante del consumo de recursos y revisiones periódicas del uso, permitiendo ajustar la infraestructura antes de que los gastos se vuelvan críticos.
+
+**R8 – Bajo soporte al cliente**
+
+Se establecerán canales claros de atención al usuario y documentación básica (como preguntas frecuentes), con el fin de mejorar la experiencia del usuario y la percepción del servicio.
+
+**R10 – Saturación del servidor al crecer usuarios**
+
+Se realizará monitoreo del rendimiento del servidor y se definirá un plan de escalamiento que permita aumentar recursos solo si es necesario.
+
+**R12 – Problemas de compatibilidad mobile (iOS/Android)**
+
+Se llevarán a cabo pruebas en distintos dispositivos y versiones de sistemas operativos, asegurando que la aplicación funcione correctamente en los entornos más utilizados por los usuarios.
+
+**R13 – Falta de pruebas suficientes**
+
+Se definirá un plan de pruebas que incluya: pruebas unitarias, pruebas automatizadas, validaciones funcionales y pruebas antes de cada despliegue, reduciendo la probabilidad de errores en producción.
+
+**R14 – Falta de monitoreo/mantenimiento**
+
+Se establecerán rutinas periódicas de revisión del sistema y monitoreo básico que permitan detectar y corregir problemas antes de que afecten a los usuarios.
+
+
 
 
 
