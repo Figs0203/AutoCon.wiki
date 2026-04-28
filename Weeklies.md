@@ -92,7 +92,7 @@ Adicionalmente se revisó la plantilla a trabajar en el proyecto (ya que todaví
 - **Próxima sesión:** Se espera tener avances con base en lo trabajado hasta el momento.
 
 
-<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/c91e4771-67a3-4725-b23c-16a99f0854ef" />
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/c91e4771-67a3-4725-b23c-16a99f0854ef" />
 
 
 # Weekly 13 (18/04/2026)
