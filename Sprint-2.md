@@ -172,6 +172,7 @@ Las pruebas implementadas se encuentran en el archivo [users/tests/test_inicio_s
 Las pruebas implementadas se encuentran en el archivo [users/tests/test_registro.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part/autocon-server/users/tests/test_registro.py).
 
 <img width="1768" height="321" alt="image" src="https://github.com/user-attachments/assets/e53e60cb-3158-4b6b-b04e-9775f56f2f4f" />
+
 ---
 
 ## g) HU-08 Eliminar formularios no usados
@@ -186,5 +187,62 @@ Las pruebas implementadas se encuentran en el archivo [users/tests/test_registro
 ### Evidencia
 
 Las pruebas implementadas se encuentran en el archivo []().
+
+---
+
+## h) HU-09 — Buscar formularios mediante filtros
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|---------------|
+| Filtro de formularios por nombre (CP-12) | Escenarios (Happy Path) | Se valida que el usuario pueda realizar búsquedas por texto sobre el nombre del formulario, verificando que el sistema filtre correctamente los resultados y retorne únicamente los registros que coinciden con el criterio ingresado. |
+| Filtro de formularios por estado (CP-13) | Integración (Happy Path) | Se verifica que el sistema permita aplicar filtros por estado (BORRADOR, ENVIADO), asegurando que los resultados devueltos correspondan únicamente al estado solicitado y manteniendo coherencia en los datos presentados. |
+| Búsqueda sin resultados y tiempo de respuesta | Performance (Flujo Alternativo) | Se valida que el sistema maneje correctamente búsquedas sin coincidencias, retornando una respuesta estructurada y manteniendo un tiempo de respuesta menor a 3 segundos, garantizando una experiencia de usuario eficiente incluso en casos sin resultados. |
+
+### Evidencia
+
+Las pruebas implementadas se encuentran en el archivo []().
+
+---
+
+## i) HU-16 — Finalizar formulario diligenciado
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|---------------|
+| Finalización exitosa del formulario (CP-20) | Escenarios (Happy Path) | Se valida el flujo completo donde un formulario correctamente diligenciado (incluyendo campos obligatorios y firmas) es enviado exitosamente, verificando la persistencia de datos y el cambio de estado a ENVIADO en la base de datos. |
+| Persistencia y cambio de estado del formulario | Integración (Happy Path) | Se verifica que el backend almacene correctamente la información enviada y actualice el estado del formulario, asegurando coherencia entre los datos y su estado final. |
+| Bloqueo de envío por campos incompletos (CP-21) | Unitarias (Flujo Alternativo) | Se valida que el sistema detecte la ausencia de campos obligatorios y firmas requeridas, bloqueando el envío y retornando errores estructurados que garantizan la integridad de los datos. |
+| Restricción de edición tras finalización | Integración (Flujo Alternativo) | Se valida que un formulario en estado ENVIADO no pueda ser modificado posteriormente, asegurando la inmutabilidad de la información registrada y evitando alteraciones indebidas. |
+
+### Evidencia
+
+Las pruebas implementadas se encuentran en el archivo []().
+
+---
+
+## j) HU-13 — Diligenciar formularios de inspección
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|---------------|
+| Selección de formato técnico (CP-11) | Escenarios (Happy Path) | Se valida que el usuario pueda consultar la lista de formatos disponibles y acceder al detalle de un formato específico, garantizando que el sistema provee correctamente la información necesaria para iniciar el diligenciamiento. |
+| Diligenciamiento y guardado como borrador (CP-7) | Integración (Happy Path) | Se verifica que el sistema permita almacenar respuestas parciales en la base de datos en estado BORRADOR, asegurando la persistencia de datos y permitiendo al usuario continuar el proceso posteriormente sin pérdida de información. |
+| Envío de formulario sin completar campos obligatorios (CP-8) | Unitarias (Flujo Alternativo) | Se valida que el sistema bloquee el envío cuando faltan campos obligatorios definidos en el schema, retornando errores estructurados que garantizan la integridad y completitud de la información antes de su envío definitivo. |
+
+### Evidencia
+
+Las pruebas implementadas se encuentran en el archivo []().
+
+---
+
+## k) HU-06 — Visualización de formatos técnicos
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|---------------|
+| Visualización de plantillas disponibles (CP-10) | Escenarios (Happy Path) | Se valida que el sistema liste correctamente únicamente los formatos activos disponibles para el usuario, filtrando aquellos inactivos, lo cual garantiza que solo se presenten opciones válidas para su uso. |
+| Visualización del detalle de un formato (CP-15) | Integración (Happy Path) | Se verifica que el usuario pueda acceder al detalle de un formato activo, validando la correcta comunicación con el backend y la estructura de los datos retornados (como el schema del formulario). |
+| Selección de formato no disponible (formato inactivo) | Unitarias (Flujo Alternativo) | Se valida que el sistema rechace el acceso a formatos inactivos o no disponibles, retornando un error controlado (404), lo que garantiza consistencia en la disponibilidad de recursos. |
+
+### Evidencia
+
+Las pruebas implementadas se encuentran en el archivo []().
+
 
 
