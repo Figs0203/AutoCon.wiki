@@ -181,7 +181,7 @@ Las pruebas implementadas se encuentran en el archivo [users/tests/test_registro
 | Eliminación exitosa de formulario | Escenarios (Happy Path) | Se valida el flujo completo donde el usuario elimina un formulario existente y este se elimina correctamente de la base de datos. |
 | Actualización del listado tras eliminación | Integración (Happy Path) | Se verifica que el listado de formularios refleje inmediatamente la eliminación realizada. |
 | Intento de eliminar formulario inexistente | Unitarias (Flujo Alternativo) | Se valida que el sistema maneje correctamente errores cuando el recurso no existe. |
-| Cancelación de eliminación (no confirmación) | Escenarios (Flujo Alternativo) | Se valida que el formulario no sea eliminado si el usuario no confirma la acción. |
+| Eliminación por usuario no autorizado | Integración (Flujo Alternativo) | Se valida que el sistema restrinja la operación de eliminación a usuarios con permisos adecuados, evitando accesos no autorizados y garantizando la seguridad y control de acceso sobre los recursos. |
 
 ### Evidencia
 
