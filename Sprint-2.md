@@ -153,3 +153,34 @@ Las pruebas implementadas se encuentran en el archivo [tests/test_ultimo_punto_g
 Las pruebas implementadas se encuentran en el archivo [users/tests/test_inicio_sesion.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part/autocon-server/users/tests/test_inicio_sesion.py).
 
 <img width="1628" height="300" alt="image" src="https://github.com/user-attachments/assets/b63bccc5-444a-46b3-a81e-85fff1d80b1a" />
+
+---
+
+## f) HU-01 Registro de usuario
+
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|---------------|
+| Registro exitoso de usuario (CP-01) | Escenarios (Happy Path) | Se valida el flujo completo de creación de usuario con datos válidos, incluyendo persistencia en base de datos y respuesta correcta del sistema. |
+| Redirección al login tras registro exitoso | Integración (Happy Path) | Se valida que después de crear la cuenta, el sistema redirige correctamente al usuario a la pantalla de inicio de sesión. |
+| Validación de formato de correo (dominio permitido) (CP-02) | Unitarias (Flujo Alternativo) | Se asegura que solo se permitan correos con dominio tipinterventoria.com, evitando registros inválidos. |
+| Validación de datos incorrectos o incompletos (CP-02) | Unitarias (Flujo Alternativo) | Se valida que el sistema rechace contraseñas cortas, campos vacíos y correos duplicados para mantener la integridad de los datos. |
+
+### Evidencia
+
+Las pruebas implementadas se encuentran en el archivo []().
+
+---
+
+## g) HU-08 Eliminar formularios no usados
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|--------------|---------------|---------------|
+| Eliminación exitosa de formulario | Escenarios (Happy Path) | Se valida el flujo completo donde el usuario elimina un formulario existente y este se elimina correctamente de la base de datos. |
+| Actualización del listado tras eliminación | Integración (Happy Path) | Se verifica que el listado de formularios refleje inmediatamente la eliminación realizada. |
+| Intento de eliminar formulario inexistente | Unitarias (Flujo Alternativo) | Se valida que el sistema maneje correctamente errores cuando el recurso no existe. |
+| Cancelación de eliminación (no confirmación) | Escenarios (Flujo Alternativo) | Se valida que el formulario no sea eliminado si el usuario no confirma la acción. |
+
+### Evidencia
+
+Las pruebas implementadas se encuentran en el archivo []().
