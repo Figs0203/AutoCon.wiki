@@ -134,7 +134,9 @@ Las pruebas implementadas se encuentran en el archivo []().
 Las pruebas implementadas se encuentran en el archivo []().
 
 <img width="1565" height="273" alt="image" src="https://github.com/user-attachments/assets/f4cdbfb0-cd16-4ef4-a76d-c92403d95c94" />
+
 ---
+## e) HU-02 Inicio de sesión
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|---------------|
