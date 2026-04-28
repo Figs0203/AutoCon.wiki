@@ -82,3 +82,24 @@ Adicionalmente se revisó la plantilla a trabajar en el proyecto (ya que todaví
 - **Próxima sesión:** Se espera tener algunos avances del proyecto con base a lo que se tiene hasta el momento, y si surgen dudas, aclararlas para que todo funcione correctamente.
 
 ![WhatsApp Image 2026-03-14 at 5 38 02 PM](https://github.com/user-attachments/assets/d230196b-325c-4407-aedf-98fb6ccdd68f)
+
+
+
+# Weekly 12 (18/04/2026)
+- **Participantes:** Equipo AutoCon
+- **Agenda:** En este encuentro, el equipo de trabajo Autocon se reunió para revisar el tema de pruebas automáticas y de usabilidad, analizando cómo se iban a definir los roles para el área de testing/developer y la parte teórica del proyecto.
+- **Inconvenientes:** No hubo inconvenientes.
+- **Próxima sesión:** Se espera tener avances con base en lo trabajado hasta el momento.
+
+
+<img width="1600" height="1000" alt="image" src="https://github.com/user-attachments/assets/c91e4771-67a3-4725-b23c-16a99f0854ef" />
+
+
+# Weekly 13 (18/04/2026)
+- **Participantes:** Equipo AutoCon
+- **Agenda:** EnEn este encuentro, el equipo de trabajo Autocon se reunió para revisar la parte del presupuesto pre-operación correspondiente a la Segunda Versión del Caso de Negocio, Sección 4.Adicionalmente, cada integrante presentó los avances correspondientes a las tareas asignadas.
+- **Inconvenientes:** No hubo inconvenientes.
+- **Próxima sesión:** Se espera tener el entregable listo para el Sprint 2.
+
+
+<img width="1600" height="1011" alt="image" src="https://github.com/user-attachments/assets/071584df-58e1-4f5f-bdc8-e2281f7482cd" />
