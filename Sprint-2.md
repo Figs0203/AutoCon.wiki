@@ -225,7 +225,10 @@ Las pruebas implementadas se encuentran en el archivo []().
 ### Evidencia
 
 <img width="1902" height="462" alt="image" src="https://github.com/user-attachments/assets/d5a90dfa-c4dc-4a38-a3de-2bb03be2b732" />
+
  Luego de realizar las prueba, se agregan mejoras para pasar el pull request y que se asegure la calidad del software
+
+<img width="1658" height="422" alt="image" src="https://github.com/user-attachments/assets/7e043321-35ae-4b7f-8d60-642fdad8665e" />
 
 Las pruebas implementadas se encuentran en el archivo []().
 
