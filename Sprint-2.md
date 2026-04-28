@@ -131,7 +131,8 @@ Las pruebas implementadas se encuentran en el archivo []().
 
 
 ### Evidencia
-Las pruebas implementadas se encuentran en el archivo []().
+Las pruebas implementadas se encuentran en el archivo [tests/test_ultimo_punto_guardado.py
+.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part/autocon-server/formats/tests/test_ultimo_punto_guardado.py).
 
 <img width="1565" height="273" alt="image" src="https://github.com/user-attachments/assets/f4cdbfb0-cd16-4ef4-a76d-c92403d95c94" />
 
@@ -147,5 +148,5 @@ Las pruebas implementadas se encuentran en el archivo []().
 
 ### Evidencia
 
-Las pruebas implementadas se encuentran en el archivo []().
+Las pruebas implementadas se encuentran en el archivo [users/tests/autocon-server/users/tests/test_inicio_sesion.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part/autocon-server/users/tests/test_inicio_sesion.py).
 <img width="1628" height="300" alt="image" src="https://github.com/user-attachments/assets/b63bccc5-444a-46b3-a81e-85fff1d80b1a" />
