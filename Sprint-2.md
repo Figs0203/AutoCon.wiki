@@ -332,10 +332,10 @@ Las pruebas implementadas se encuentran en el archivo [users/tests/test_inicio_s
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|---------------|
-| Registro exitoso de usuario (CP-01) | Escenarios (Happy Path) | Se valida el flujo completo de creación de usuario con datos válidos, incluyendo persistencia en base de datos y respuesta correcta del sistema. |
+| Registro exitoso de usuario [CP01](https://github.com/users/Figs0203/projects/7?pane=issue&itemId=167601740&issue=Figs0203%7CAutoCon%7C24) | Escenarios (Happy Path) | Se valida el flujo completo de creación de usuario con datos válidos, incluyendo persistencia en base de datos y respuesta correcta del sistema. |
 | Redirección al login tras registro exitoso | Integración (Happy Path) | Se valida que después de crear la cuenta, el sistema redirige correctamente al usuario a la pantalla de inicio de sesión. |
-| Validación de formato de correo (dominio permitido) (CP-02) | Unitarias (Flujo Alternativo) | Se asegura que solo se permitan correos con dominio tipinterventoria.com, evitando registros inválidos. |
-| Validación de datos incorrectos o incompletos (CP-02) | Unitarias (Flujo Alternativo) | Se valida que el sistema rechace contraseñas cortas, campos vacíos y correos duplicados para mantener la integridad de los datos. |
+| Validación de formato de correo (dominio permitido) [CP02](https://github.com/users/Figs0203/projects/7?pane=issue&itemId=167605400&issue=Figs0203%7CAutoCon%7C25) | Unitarias (Flujo Alternativo) | Se asegura que solo se permitan correos con dominio tipinterventoria.com, evitando registros inválidos. |
+| Validación de datos incorrectos o incompletos [CP02](https://github.com/users/Figs0203/projects/7?pane=issue&itemId=167605400&issue=Figs0203%7CAutoCon%7C25) | Unitarias (Flujo Alternativo) | Se valida que el sistema rechace contraseñas cortas, campos vacíos y correos duplicados para mantener la integridad de los datos. |
 
 ### Evidencia
 
@@ -367,8 +367,8 @@ Las pruebas implementadas se encuentran en el archivo [formats/tests/test_form_n
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|---------------|
-| Filtro de formularios por nombre (CP-12) | Escenarios (Happy Path) | Se valida que el usuario pueda realizar búsquedas por texto sobre el nombre del formulario, verificando que el sistema filtre correctamente los resultados y retorne únicamente los registros que coinciden con el criterio ingresado. |
-| Filtro de formularios por estado (CP-13) | Integración (Happy Path) | Se verifica que el sistema permita aplicar filtros por estado (BORRADOR, ENVIADO), asegurando que los resultados devueltos correspondan únicamente al estado solicitado y manteniendo coherencia en los datos presentados. |
+| Filtro de formularios por nombre [CP12](https://github.com/users/Figs0203/projects/7?pane=issue&itemId=167932942&issue=Figs0203%7CAutoCon%7C36) | Escenarios (Happy Path) | Se valida que el usuario pueda realizar búsquedas por texto sobre el nombre del formulario, verificando que el sistema filtre correctamente los resultados y retorne únicamente los registros que coinciden con el criterio ingresado. |
+| Filtro de formularios por estado [CP13](https://github.com/users/Figs0203/projects/7?pane=issue&itemId=167935930&issue=Figs0203%7CAutoCon%7C37) | Integración (Happy Path) | Se verifica que el sistema permita aplicar filtros por estado (BORRADOR, ENVIADO), asegurando que los resultados devueltos correspondan únicamente al estado solicitado y manteniendo coherencia en los datos presentados. |
 | Búsqueda sin resultados y tiempo de respuesta | Performance (Flujo Alternativo) | Se valida que el sistema maneje correctamente búsquedas sin coincidencias, retornando una respuesta estructurada y manteniendo un tiempo de respuesta menor a 3 segundos, garantizando una experiencia de usuario eficiente incluso en casos sin resultados. |
 
 ### Evidencia
@@ -389,9 +389,9 @@ Las pruebas implementadas se encuentran en el archivo [formats/tests/test_busque
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|---------------|
-| Finalización exitosa del formulario (CP-20) | Escenarios (Happy Path) | Se valida el flujo completo donde un formulario correctamente diligenciado (incluyendo campos obligatorios y firmas) es enviado exitosamente, verificando la persistencia de datos y el cambio de estado a ENVIADO en la base de datos. |
+| Finalización exitosa del formulario [CP20](https://github.com/users/Figs0203/projects/7?pane=issue&itemId=168661373&issue=Figs0203%7CAutoCon%7C46) | Escenarios (Happy Path) | Se valida el flujo completo donde un formulario correctamente diligenciado (incluyendo campos obligatorios y firmas) es enviado exitosamente, verificando la persistencia de datos y el cambio de estado a ENVIADO en la base de datos. |
 | Persistencia y cambio de estado del formulario | Integración (Happy Path) | Se verifica que el backend almacene correctamente la información enviada y actualice el estado del formulario, asegurando coherencia entre los datos y su estado final. |
-| Bloqueo de envío por campos incompletos (CP-21) | Unitarias (Flujo Alternativo) | Se valida que el sistema detecte la ausencia de campos obligatorios y firmas requeridas, bloqueando el envío y retornando errores estructurados que garantizan la integridad de los datos. |
+| Bloqueo de envío por campos incompletos [CP21](https://github.com/users/Figs0203/projects/7?pane=issue&itemId=168662118&issue=Figs0203%7CAutoCon%7C47) | Unitarias (Flujo Alternativo) | Se valida que el sistema detecte la ausencia de campos obligatorios y firmas requeridas, bloqueando el envío y retornando errores estructurados que garantizan la integridad de los datos. |
 | Restricción de edición tras finalización | Integración (Flujo Alternativo) | Se valida que un formulario en estado ENVIADO no pueda ser modificado posteriormente, asegurando la inmutabilidad de la información registrada y evitando alteraciones indebidas. |
 
 ### Evidencia
@@ -407,9 +407,9 @@ Las pruebas implementadas se encuentran en el archivo [formats/tests/test_finali
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|---------------|
-| Selección de formato técnico (CP-11) | Escenarios (Happy Path) | Se valida que el usuario pueda consultar la lista de formatos disponibles y acceder al detalle de un formato específico, garantizando que el sistema provee correctamente la información necesaria para iniciar el diligenciamiento. |
-| Diligenciamiento y guardado como borrador (CP-7) | Integración (Happy Path) | Se verifica que el sistema permita almacenar respuestas parciales en la base de datos en estado BORRADOR, asegurando la persistencia de datos y permitiendo al usuario continuar el proceso posteriormente sin pérdida de información. |
-| Envío de formulario sin completar campos obligatorios (CP-8) | Unitarias (Flujo Alternativo) | Se valida que el sistema bloquee el envío cuando faltan campos obligatorios definidos en el schema, retornando errores estructurados que garantizan la integridad y completitud de la información antes de su envío definitivo. |
+| Selección de formato técnico [CP11](https://github.com/users/Figs0203/projects/7?pane=issue&itemId=167910167&issue=Figs0203%7CAutoCon%7C34) | Escenarios (Happy Path) | Se valida que el usuario pueda consultar la lista de formatos disponibles y acceder al detalle de un formato específico, garantizando que el sistema provee correctamente la información necesaria para iniciar el diligenciamiento. |
+| Diligenciamiento y guardado como borrador [CP07](https://github.com/users/Figs0203/projects/7?pane=issue&itemId=167823967&issue=Figs0203%7CAutoCon%7C30) | Integración (Happy Path) | Se verifica que el sistema permita almacenar respuestas parciales en la base de datos en estado BORRADOR, asegurando la persistencia de datos y permitiendo al usuario continuar el proceso posteriormente sin pérdida de información. |
+| Envío de formulario sin completar campos obligatorios [CP08](https://github.com/users/Figs0203/projects/7?pane=issue&itemId=167901955&issue=Figs0203%7CAutoCon%7C31) | Unitarias (Flujo Alternativo) | Se valida que el sistema bloquee el envío cuando faltan campos obligatorios definidos en el schema, retornando errores estructurados que garantizan la integridad y completitud de la información antes de su envío definitivo. |
 
 ### Evidencia
 
@@ -422,8 +422,8 @@ Las pruebas implementadas se encuentran en el archivo [formats/tests/test_dilige
 ## k) HU-06 — Visualización de formatos técnicos
 | Funcionalidad | Tipo de Prueba | Justificación |
 |--------------|---------------|---------------|
-| Visualización de plantillas disponibles (CP-10) | Escenarios (Happy Path) | Se valida que el sistema liste correctamente únicamente los formatos activos disponibles para el usuario, filtrando aquellos inactivos, lo cual garantiza que solo se presenten opciones válidas para su uso. |
-| Visualización del detalle de un formato (CP-15) | Integración (Happy Path) | Se verifica que el usuario pueda acceder al detalle de un formato activo, validando la correcta comunicación con el backend y la estructura de los datos retornados (como el schema del formulario). |
+| Visualización de plantillas disponibles [CP10](https://github.com/users/Figs0203/projects/7?pane=issue&itemId=167908239&issue=Figs0203%7CAutoCon%7C33) | Escenarios (Happy Path) | Se valida que el sistema liste correctamente únicamente los formatos activos disponibles para el usuario, filtrando aquellos inactivos, lo cual garantiza que solo se presenten opciones válidas para su uso. |
+| Visualización del detalle de un formato [CP15](https://github.com/users/Figs0203/projects/7?pane=issue&itemId=168638218&issue=Figs0203%7CAutoCon%7C43) | Integración (Happy Path) | Se verifica que el usuario pueda acceder al detalle de un formato activo, validando la correcta comunicación con el backend y la estructura de los datos retornados (como el schema del formulario). |
 | Selección de formato no disponible (formato inactivo) | Unitarias (Flujo Alternativo) | Se valida que el sistema rechace el acceso a formatos inactivos o no disponibles, retornando un error controlado (404), lo que garantiza consistencia en la disponibilidad de recursos. |
 
 ### Evidencia
