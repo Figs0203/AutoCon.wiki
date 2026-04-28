@@ -101,6 +101,9 @@ Las pruebas implementadas se encuentran en el archivo [tests/test_imagenes.py](h
 
 Las pruebas implementadas se encuentran en el archivo []().
 
+<img width="1865" height="284" alt="image" src="https://github.com/user-attachments/assets/792f55b2-7a8f-4720-9967-df3d38be5973" />
+
+Luego de correr las pruebas, se corrigen los errores y bugs para asegurar la calidad del software 
 ---
 
 
@@ -205,6 +208,8 @@ Las pruebas implementadas se encuentran en el archivo [users/tests/test_registro
 
 Las pruebas implementadas se encuentran en el archivo []().
 
+<img width="1878" height="422" alt="image" src="https://github.com/user-attachments/assets/8224a9bf-fa52-4c06-b175-782d139bc930" />
+
 ---
 
 ## h) HU-09 — Buscar formularios mediante filtros
@@ -216,6 +221,9 @@ Las pruebas implementadas se encuentran en el archivo []().
 | Búsqueda sin resultados y tiempo de respuesta | Performance (Flujo Alternativo) | Se valida que el sistema maneje correctamente búsquedas sin coincidencias, retornando una respuesta estructurada y manteniendo un tiempo de respuesta menor a 3 segundos, garantizando una experiencia de usuario eficiente incluso en casos sin resultados. |
 
 ### Evidencia
+
+<img width="1902" height="462" alt="image" src="https://github.com/user-attachments/assets/d5a90dfa-c4dc-4a38-a3de-2bb03be2b732" />
+ Luego de realizar las prueba, se agregan mejoras para pasar el pull request y que se asegure la calidad del software
 
 Las pruebas implementadas se encuentran en el archivo []().
 
@@ -234,6 +242,9 @@ Las pruebas implementadas se encuentran en el archivo []().
 
 Las pruebas implementadas se encuentran en el archivo []().
 
+<img width="1813" height="397" alt="image" src="https://github.com/user-attachments/assets/cc47bd38-f037-46f3-aee3-678966c654c6" />
+
+
 ---
 
 ## j) HU-13 — Diligenciar formularios de inspección
@@ -248,6 +259,8 @@ Las pruebas implementadas se encuentran en el archivo []().
 
 Las pruebas implementadas se encuentran en el archivo []().
 
+<img width="1807" height="392" alt="image" src="https://github.com/user-attachments/assets/9692b7d0-9cd0-4dc1-bfaa-1a29c3585f2d" />
+
 ---
 
 ## k) HU-06 — Visualización de formatos técnicos
@@ -260,6 +273,7 @@ Las pruebas implementadas se encuentran en el archivo []().
 ### Evidencia
 
 Las pruebas implementadas se encuentran en el archivo []().
+<img width="1779" height="429" alt="image" src="https://github.com/user-attachments/assets/d975580d-bc82-416f-abab-2d21021b607d" />
 
 
 
