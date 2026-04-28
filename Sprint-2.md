@@ -60,7 +60,156 @@ Para estos costos fijos tomamos en cuenta que las cuentas de tienda para Apple d
 
 ## Sección 6
 
-###  Protocolo Pruebas de Usabilidad
+## Pruebas de usabilidad | Protocolo de investigación de usuarios
+
+**Nombre del proyecto:** Autocon
+
+---
+
+## 1. Objetivo principal
+
+Evaluar la experiencia de usuario en la aplicación móvil AutoCon, analizando qué tan intuitiva resulta la interacción con los formularios de inspección y qué tan fácilmente los usuarios comprenden y ejecutan las funciones principales del sistema en un contexto de uso real de manera eficaz, eficiente y satisfactoria.
+
+---
+
+## 2. Metodología
+
+La prueba se llevará a cabo mediante sesiones moderadas con usuarios finales, es decir supervisores técnicos y socios, iniciando con una fase de planeación donde se definirán tareas concretas que son críticas dentro de la aplicación. Posteriormente, se realizará el reclutamiento de entre 2 y 4 participantes que correspondan al perfil real de uso del sistema. Las sesiones se realizarán en un entorno controlado donde cada participante utilizará su propio dispositivo móvil. Antes de comenzar, se instalará el aplicativo en cada dispositivo, verificando permisos necesarios (almacenamiento, cámara, etc.) para garantizar que la interacción sea lo más cercana posible al contexto real de uso.
+
+Durante la sesión, se le pedirá al usuario ejecutar tareas específicas sin recibir ayuda del evaluador, mientras se registran métricas como el tiempo que tarda en completar cada tarea, la cantidad de errores cometidos y los puntos donde presenta dudas o interrupciones. Se utilizará un cronómetro para medir el tiempo desde que el usuario inicia la tarea hasta que la completa correctamente. Al finalizar cada tarea, se realizarán preguntas puntuales sobre la experiencia (facilidad, confusión, confianza en el sistema). Finalmente, se recopilarán todos los datos obtenidos para analizarlos, identificando patrones de comportamiento, dificultades recurrentes y posibles mejoras en la usabilidad del sistema.
+
+### Equipos y herramientas
+
+- 1 computador
+- 3 dispositivos móviles (Android/iOS)
+- Cronómetro
+- Software de grabación de pantalla
+
+---
+
+## 3. Logística de la prueba
+
+| Campo | Detalle |
+|---|---|
+| **Lugar** | Zona de construcción (futuro edificio Treebal), Los Balsos n. 1, El Poblado, Medellín |
+| **Fecha** | 15 de mayo de 2026 |
+| **Hora** | 9:00 a.m. |
+
+### Agenda
+
+1. Preparación de la prueba
+2. Inicio de la prueba con usuarios
+3. Entrega de incentivo
+
+### Roles y responsabilidades
+
+| Rol | Responsabilidad |
+|---|---|
+| **Moderador de la prueba** | Dirige la sesión de usabilidad. Explica el objetivo, da las instrucciones de cada tarea y guía al usuario sin intervenir en sus decisiones. Se asegura de que la sesión fluya correctamente y que el usuario se sienta cómodo. |
+| **Encargado de medir tiempos y métricas** | Mide el desempeño del usuario durante la prueba. Registra el tiempo de ejecución de cada tarea, la tasa de éxito, la cantidad de errores y si el usuario necesitó ayuda. |
+| **Encargado del sistema** | Garantiza que la aplicación funcione correctamente durante la prueba. Prepara el entorno, configura cuentas de prueba y resuelve posibles fallos técnicos que puedan afectar la sesión. |
+| **Encargado de documentar** | Recopila toda la información de la sesión: fotos, videos y notas sobre comentarios del usuario, percepciones, dificultades y nivel de satisfacción para su posterior análisis. |
+| **Usuarios finales (4)** | Realizan las tareas dentro de la prueba. Interactúan con la aplicación de forma natural, siguiendo las instrucciones dadas y aportando retroalimentación sobre su experiencia. |
+
+---
+
+## 4. Muestra
+
+**Socios:** Profesionales independientes del sector construcción que gestionan documentación técnica y requieren herramientas que les permitan organizar información y generar reportes claros para sus clientes.
+
+**Supervisores técnicos:** Profesionales encargados de verificar en obra el cumplimiento normativo, con alta carga documental y necesidad de registrar información en campo de forma rápida y confiable.
+
+---
+
+## 5. Flujo de actividades de una sesión
+
+### Introducción al usuario
+- Contextualización del usuario
+- Describir de forma general qué se busca evaluar
+- Instrucciones generales sobre la prueba
+- Aclarar que el evaluador no dará ayuda durante las tareas
+
+### Preparación del entorno y revisión técnica
+- Instalación de la aplicación en el dispositivo móvil del usuario
+- Verificación de permisos necesarios (almacenamiento, cámara)
+- Confirmación de acceso correcto al sistema
+- Preparación de herramientas de medición
+- Firma del consentimiento informado
+
+### Ejecución de la sesión
+- Presentación de cada tarea de forma individual
+- Lectura del escenario e instrucción al usuario
+- Inicio de medición de tiempo desde que el usuario comienza
+- Observación y registro de métricas
+- Aplicación de preguntas durante y después de la prueba
+
+### Cierre
+- Entrega de incentivo
+- Agradecimiento y cierre
+
+---
+
+## 6. Hipótesis
+
+---
+
+### Hipótesis 1
+
+> Si se ubica la funcionalidad de anexar imágenes al final del formulario en lugar de integrarla en cada campo, entonces los usuarios podrán completar primero la información textual y luego adjuntar evidencia visual de forma más organizada, lo que resultará en una **reducción del tiempo de diligenciamiento en al menos un 20%** y menos interrupciones durante el proceso, para mejorar la fluidez y concentración del usuario en campo.
+
+#### Preguntas previas
+
+- ¿Cómo sueles registrar evidencia visual cuando realizas una inspección?
+- ¿En qué momento del proceso acostumbras a tomar o adjuntar fotos?
+- ¿Qué tan importante consideras incluir imágenes dentro de un formulario técnico?
+
+#### Tarea 1
+
+**Escenario:** Usted está realizando una inspección técnica y ya ha diligenciado toda la información del formulario. Ahora necesita adjuntar evidencia fotográfica del estado de la obra (por ejemplo, grietas, materiales o estructuras específicas) para complementar el reporte.
+
+**Instrucción:** Complete el formulario y, al finalizar, adjunte dos imágenes desde su dispositivo que representen la evidencia de la inspección.
+
+#### Preguntas posteriores
+
+- ¿Si pudieras cambiar algo del proceso de agregar imágenes, qué sería?
+- ¿Hubo algún momento en el que no supieras qué hacer?
+
+#### Criterios de evaluación
+
+| Criterio | Meta |
+|---|---|
+| Usuarios que completan la tarea correctamente | 3 de 4 |
+| Usuarios que la completan en 3–5 minutos | 2 de 4 |
+
+---
+
+### Hipótesis 2
+
+> Si se mejora la organización del formulario mediante una estructura clara en formularios largos a través de **barras de progreso** y se aumenta la visibilidad de los botones principales (como guardar y enviar) durante todo el proceso, entonces los usuarios podrán diligenciar y gestionar el formulario de manera más fluida sin perderse ni desplazarse innecesariamente, lo que resultará en una **reducción del tiempo total de diligenciamiento en al menos un 25%** y una **tasa de finalización ≥ 90%**, para mejorar la eficiencia y experiencia de uso en dispositivos móviles en campo.
+
+#### Preguntas previas
+
+- ¿Qué te ayuda a no perderte cuando estás usando una aplicación con varios pasos?
+- ¿Qué te ayuda a entender cuánto te falta para terminar una tarea en una app?
+
+#### Tarea 2
+
+**Escenario:** Usted está realizando una inspección técnica y ya ha diligenciado toda la información del formulario. Ahora necesita adjuntar evidencia fotográfica del estado de la obra (por ejemplo, grietas, materiales o estructuras específicas) para complementar el reporte.
+
+**Instrucción:** Diligencie el formulario asegurándose de completar todas las secciones y realice la acción necesaria para guardarlo o finalizarlo.
+
+#### Preguntas posteriores
+
+- ¿Cómo te diste cuenta de cuánto te faltaba por completar?
+- Si tuvieras que hacer esta tarea varias veces en el día, ¿qué cambiarías para hacerla más ágil?
+
+#### Criterios de evaluación
+
+| Criterio | Meta |
+|---|---|
+| Usuarios que encuentran guardar/finalizar sin ayuda | 3 de 4 |
+| Errores por usuario durante la tarea | Máximo 3 |
+| Usuarios que completan la tarea sin solicitar ayuda | 3 de 4 |
 
 
 ## Sección 7
