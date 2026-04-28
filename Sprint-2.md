@@ -138,6 +138,8 @@ Las pruebas implementadas se encuentran en el archivo [tests/test_autoguardado.p
 
 Las pruebas implementadas se encuentran en el archivo []().
 
+<img width="1660" height="322" alt="image" src="https://github.com/user-attachments/assets/a4c56f91-b077-49fb-b0f1-f7b002c8f5d5" />
+
 
 ---
 ## d) HU-15 Continuar formulario desde el último punto guardado
