@@ -34,7 +34,8 @@ Se tomo un valor promedio de un portátil en el mercado por $3.500.000 COP con u
 
 Para estos costos fijos tomamos en cuenta que las cuentas de tienda para Apple developer es de aprox. $370.000 COP anuales ( aprox. $33.000 COP / mes ) para Google Play es pago único de $100.000 COP, diferido a 2 años ($4.200 COP / mes). Para el rubro de infraestructura tome en cuenta estos datos:
 
-<img width="605" height="670" alt="image" src="https://github.com/user-attachments/assets/d66645aa-f08c-4a27-ab2f-76c72d7ece9c" />
+<img width="617" height="366" alt="image" src="https://github.com/user-attachments/assets/15e91de2-9f57-4aa2-bfaa-8d1f81795690" />
+
 
 | Rubro                        | Valor mensual (COP) | Notas |
 |-----------------------------|--------------------|------|
@@ -50,14 +51,13 @@ Para estos costos fijos tomamos en cuenta que las cuentas de tienda para Apple d
 | Rubro                          | Valor por usuario (COP) | Notas |
 |--------------------------------|------------------------|------|
 | Uso de infraestructura         | $1.000                 | CPU + requests |
-| Almacenamiento de imágenes     | $500                   | Depende de volumen |
-| Transferencia de datos         | $500                   | Descargas / uploads |
-| Soporte por usuario            | $1.000                 | Muy básico |
+| Almacenamiento de imágenes     | $1.000                   | Depende de volumen |
+| Transferencia de datos         | $1.000                   | Descargas / uploads |
 | **Total variable / usuario**   | **$3.000**             | |
 
 ## Riesgos
 
-###  Matriz de Riesgos
+###  Inventario de Riesgos
 
 | ID  | Riesgo | Descripción | 
 |-----|--------|-------------|
@@ -75,6 +75,8 @@ Para estos costos fijos tomamos en cuenta que las cuentas de tienda para Apple d
 | R14 | Falta de monitoreo/mantenimiento | No supervisar el sistema impide detectar fallas a tiempo, lo que puede agravar problemas operativos. |
 
 ### Matriz de Probabilidad e Impacto
+
+
 
 
 ###  Mitigación de Riesgos
