@@ -76,6 +76,7 @@ Para estos costos fijos tomamos en cuenta que las cuentas de tienda para Apple d
 
 ### Matriz de Probabilidad e Impacto
 
+<img width="1278" height="312" alt="image" src="https://github.com/user-attachments/assets/29963f53-57f0-407d-8dab-97d359791dd8" />
 
 
 
