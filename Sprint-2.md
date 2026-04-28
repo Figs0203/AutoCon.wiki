@@ -248,7 +248,7 @@ Las pruebas implementadas se encuentran en el archivo [tests/test_imagenes.py](h
 
 ### Evidencia
 
-Las pruebas implementadas se encuentran en el archivo []().
+Las pruebas implementadas se encuentran en el archivo [formats/tests/test_reporte_pdf.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part_sprint/autocon-server/formats/tests/test_reporte_pdf.py).
 
 <img width="1865" height="284" alt="image" src="https://github.com/user-attachments/assets/792f55b2-7a8f-4720-9967-df3d38be5973" />
 
@@ -285,7 +285,7 @@ Las pruebas implementadas se encuentran en el archivo [tests/test_autoguardado.p
 
 ### Evidencia
 
-Las pruebas implementadas se encuentran en el archivo []().
+Las pruebas implementadas se encuentran en el archivo [formats/tests/test_nombre_formulario.py](https://github.com/Figs0203/AutoCon/blob/main/autocon-server/formats/tests/test_nombre_formulario.py).
 
 <img width="1660" height="322" alt="image" src="https://github.com/user-attachments/assets/a4c56f91-b077-49fb-b0f1-f7b002c8f5d5" />
 
@@ -357,7 +357,7 @@ Las pruebas implementadas se encuentran en el archivo [users/tests/test_registro
 
 ### Evidencia
 
-Las pruebas implementadas se encuentran en el archivo []().
+Las pruebas implementadas se encuentran en el archivo [formats/tests/test_form_no_usados.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part_sprint/autocon-server/formats/tests/test_form_no_usados.py).
 
 <img width="1878" height="422" alt="image" src="https://github.com/user-attachments/assets/8224a9bf-fa52-4c06-b175-782d139bc930" />
 
@@ -373,13 +373,15 @@ Las pruebas implementadas se encuentran en el archivo []().
 
 ### Evidencia
 
+Las pruebas implementadas se encuentran en el archivo [formats/tests/test_busqueda_filtros.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part_sprint/autocon-server/formats/tests/test_busqueda_filtros.py).
+
 <img width="1902" height="462" alt="image" src="https://github.com/user-attachments/assets/d5a90dfa-c4dc-4a38-a3de-2bb03be2b732" />
 
  Luego de realizar las prueba, se agregan mejoras para pasar el pull request y que se asegure la calidad del software
 
 <img width="1658" height="422" alt="image" src="https://github.com/user-attachments/assets/7e043321-35ae-4b7f-8d60-642fdad8665e" />
 
-Las pruebas implementadas se encuentran en el archivo []().
+
 
 ---
 
@@ -394,7 +396,7 @@ Las pruebas implementadas se encuentran en el archivo []().
 
 ### Evidencia
 
-Las pruebas implementadas se encuentran en el archivo []().
+Las pruebas implementadas se encuentran en el archivo [formats/tests/test_finalizar_form.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part_sprint/autocon-server/formats/tests/test_finalizar_form.py).
 
 <img width="1813" height="397" alt="image" src="https://github.com/user-attachments/assets/cc47bd38-f037-46f3-aee3-678966c654c6" />
 
@@ -411,7 +413,7 @@ Las pruebas implementadas se encuentran en el archivo []().
 
 ### Evidencia
 
-Las pruebas implementadas se encuentran en el archivo []().
+Las pruebas implementadas se encuentran en el archivo [formats/tests/test_diligenciamiento.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part_sprint/autocon-server/formats/tests/test_diligenciamiento.py).
 
 <img width="1807" height="392" alt="image" src="https://github.com/user-attachments/assets/9692b7d0-9cd0-4dc1-bfaa-1a29c3585f2d" />
 
@@ -426,7 +428,7 @@ Las pruebas implementadas se encuentran en el archivo []().
 
 ### Evidencia
 
-Las pruebas implementadas se encuentran en el archivo []().
+Las pruebas implementadas se encuentran en el archivo [formats/tests/test_visualizar_form.py](https://github.com/Figs0203/AutoCon/blob/feature/test_part_sprint/autocon-server/formats/tests/test_visualizar_form.py).
 <img width="1779" height="429" alt="image" src="https://github.com/user-attachments/assets/d975580d-bc82-416f-abab-2d21021b607d" />
 
 
