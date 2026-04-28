@@ -83,7 +83,35 @@ Adicionalmente se revisó la plantilla a trabajar en el proyecto (ya que todaví
 
 ![WhatsApp Image 2026-03-14 at 5 38 02 PM](https://github.com/user-attachments/assets/d230196b-325c-4407-aedf-98fb6ccdd68f)
 
+# Weekly 8 (21/03/2026)
+- **Participantes:** Equipo AutoCon
+- **Agenda:** En este encuentro el equipo revisó el estado actual de las historias de usuario asignadas, verificando cuáles estaban en progreso y cuáles presentaban bloqueos. Se discutió la integración entre el frontend y el backend, asegurando que los endpoints definidos fueran consistentes con lo que se estaba construyendo en cada parte.
+- **Inconvenientes:** Algunos integrantes tuvieron dudas sobre cómo conectar correctamente ciertas funcionalidades entre el back y el front, pero se resolvieron en la misma sesión.
+- **Próxima sesión:** Se espera tener avances concretos en las HU en progreso y revisar que la integración esté funcionando correctamente a nivel local.
 
+---
+
+# Weekly 9 (28/03/2026)
+- **Participantes:** Equipo AutoCon
+- **Agenda:** El equipo se reunió para revisar los avances individuales de cada integrante con respecto a las HU asignadas. Se hizo una revisión del repositorio para verificar que los cambios subidos estuvieran bien organizados y no generaran conflictos entre ramas. También se discutió brevemente la estructura de la base de datos para asegurarse de que todos tuvieran claridad sobre los modelos definidos.
+- **Inconvenientes:** Se presentaron algunos conflictos menores al momento de hacer merge entre ramas, pero se resolvieron revisando el historial de cambios.
+- **Próxima sesión:** Se espera tener las HU del sprint en un estado más avanzado y preparar lo necesario para la revisión del sprint.
+
+---
+
+# Weekly 10 - Sprint Review (04/04/2026)
+- **Participantes:** Equipo AutoCon
+- **Agenda:** En esta sesión se realizó la revisión del Sprint 1, presentando los avances logrados durante las semanas anteriores. El equipo expuso las funcionalidades implementadas, los criterios de aceptación cumplidos y los puntos que quedaron pendientes para el siguiente sprint. También se hizo una retrospectiva interna para identificar qué aspectos del proceso de trabajo se podían mejorar.
+- **Inconvenientes:** Algunas HU no pudieron completarse al 100% dentro del sprint, lo cual se tuvo en cuenta para la planificación del Sprint 2.
+- **Próxima sesión:** Inicio del Sprint 2 con la asignación de nuevas tareas y ajustes según lo aprendido en la retrospectiva.
+
+---
+
+# Weekly 11 (11/04/2026)
+- **Participantes:** Equipo AutoCon
+- **Agenda:** Con el inicio del Sprint 2, el equipo realizó la asignación de las nuevas historias de usuario. Se revisaron las funcionalidades pendientes del sprint anterior y se priorizaron las tareas más críticas para este ciclo. Cada integrante expuso su plan de trabajo para las próximas semanas.
+- **Inconvenientes:** No hubo inconvenientes. La sesión fue principalmente de organización y planificación.
+- **Próxima sesión:** Se espera ver los primeros avances del Sprint 2 y resolver cualquier duda técnica que surja durante el desarrollo.
 
 # Weekly 12 (18/04/2026)
 - **Participantes:** Equipo AutoCon
