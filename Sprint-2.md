@@ -217,7 +217,10 @@ Durante la sesión, se le pedirá al usuario ejecutar tareas específicas sin re
 - Lectura del escenario e instrucción al usuario
 - Inicio de medición de tiempo desde que el usuario comienza
 - Observación y registro de métricas
-- Aplicación de preguntas durante y después de la prueba
+- Aplicación de preguntas durante y después de la prueba (oral/forms) 
+[link al formulario](https://forms.cloud.microsoft/r/chTLtk2iYw) 
+<img width="150" alt="image" src="https://github.com/user-attachments/assets/e7bb6aa3-47ad-489a-8260-26d68400c201" />
+
 
 ### Cierre
 - Entrega de incentivo
