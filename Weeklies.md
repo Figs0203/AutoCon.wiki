@@ -102,4 +102,4 @@ Adicionalmente se revisó la plantilla a trabajar en el proyecto (ya que todaví
 - **Próxima sesión:** Se espera tener el entregable listo para el Sprint 2.
 
 
-<img width="1600" height="1011" alt="image" src="https://github.com/user-attachments/assets/071584df-58e1-4f5f-bdc8-e2281f7482cd" />
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/071584df-58e1-4f5f-bdc8-e2281f7482cd" />
