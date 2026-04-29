@@ -4,7 +4,7 @@
 
 ## Presupuesto Pre-Operación
 
-**Duración:** 5 meses  
+**Duración:** 4 meses (16 semanas) 
 
 ### Dedicación mensual
 - Desarrolladores: 16 h/mes c/u  
@@ -20,15 +20,15 @@ Se tomo un valor promedio de un portátil en el mercado por $3.500.000 COP con u
 
 ###  Presupuesto Pre-Operación
 
-| RUBRO    | UNIDAD              | COSTO UNITARIO (COP) | CANTIDAD | SUBTOTAL (COP) | TOTAL 5 MESES (COP) |
+| RUBRO    | UNIDAD              | COSTO UNITARIO (COP) | CANTIDAD | SUBTOTAL (COP) | TOTAL 4 MESES (COP) |
 |----------|--------------------|---------------------|----------|----------------|---------------|
-| PERSONAL | Desarrollador      | $560.000 / mes      | 3        | $1.680.000     | $8.400.000    |
-| PERSONAL | Tester (Automatización)             | $400.000 / mes      | 1        | $400.000       | $2.000.000    |
-| PERSONAL | Project Manager    | $360.000 / mes      | 1        | $360.000       | $1.800.000    |
-| EQUIPOS  | Computador         | $3.000 / mes       | 5        | $15.000       | $75.000    |
-| LICENCIAS| Copilot Studio| $107.657 / mes         | 3        | $322.971              | $1.614.855 |
+| PERSONAL | Desarrollador      | $560.000 / mes      | 3        | $1.680.000     | $6.720.000   |
+| PERSONAL | Tester (Automatización)             | $400.000 / mes      | 1        | $400.000       | $1.600.000    |
+| PERSONAL | Project Manager    | $360.000 / mes      | 1        | $360.000       | $1.440.000    |
+| EQUIPOS  | Computador         | $3.000 / mes       | 5        | $15.000       | $60.000    |
+| LICENCIAS| Copilot Studio| $107.657 / mes         | 3        | $322.971              | $1.291.884 |
 | LEGAL    | Propiedad intelectual | $0    | 1        | $0              | $0 |
-|  |      |    |     |  TOTAL  |    $13.889.855 |
+|  |      |    |     |  TOTAL  |    $11.111.884 |
 
 ### Costos Fijos (mensuales)
 
@@ -41,10 +41,9 @@ Para estos costos fijos tomamos en cuenta que las cuentas de tienda para Apple d
 |-----------------------------|--------------------|------|
 | Mantenimiento software      | $400.000           | Dev parcial (soporte + bugs básicos) |
 | Infraestructura base        | $150.000           | Instancia bajo demanda AWS |
-| Herramientas                | $80.000            | GitHub, Figma, etc. |
 | Soporte / servicio cliente  | $200.000           | Bajo volumen, parcial |
 | Cuentas tiendas (prorrateo) | $37.200            | Apple + Google |
-| **Total Costos Fijos**      | **$867.000**       | |
+| **Total Costos Fijos**      | **$787.000**       | |
 
 ### Costos Variables (por usuario)
 
