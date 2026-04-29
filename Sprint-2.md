@@ -76,7 +76,35 @@ Para estos costos fijos tomamos en cuenta que las cuentas de tienda para Apple d
 
 <img width="1278" height="312" alt="image" src="https://github.com/user-attachments/assets/29963f53-57f0-407d-8dab-97d359791dd8" />
 
+### Matriz RACI General del Proyecto
 
+PM (Accountable) → Project Manger, responsable por el proyecto
+DEV (Responsible) → Desarrollador, ejecuta la mayoría del trabajo técnico
+QA → entra en validación y calidad
+OPS → Desarrollador encargado de infraestructura
+CL → cliente/usuario como fuente de feedback
+
+| Actividad / Fase                         | R (Responsible) | A (Accountable) | C (Consulted)        | I (Informed)        |
+|------------------------------------------|-----------------|-----------------|----------------------|---------------------|
+| Definición de requisitos                 | PM              | PM              | CL, DEV              | QA                  |
+| Diseño UX/UI                             | DEV             | PM              | CL, QA               | -                   |
+| Arquitectura del sistema                 | DEV             | PM              | OPS                  | QA                  |
+| Desarrollo backend                       | DEV             | PM              | -                    | QA                  |
+| Desarrollo mobile (frontend)             | DEV             | PM              | QA                   | CL                  |
+| Integración de funcionalidades           | DEV             | PM              | QA                   | CL                  |
+| Gestión de base de datos (SQLite)        | DEV             | PM              | DEV                  | -                   |
+| Gestión de almacenamiento (imágenes)     | DEV             | PM              | OPS                  | QA                  |
+| Pruebas funcionales                      | QA              | PM              | DEV                  | CL                  |
+| Pruebas de usabilidad                    | QA              | PM              | CL                   | DEV                 |
+| Corrección de bugs                       | DEV             | PM              | QA                   | CL                  |
+| Configuración de infraestructura         | OPS             | PM              | DEV                  | QA                  |
+| Despliegue (deployment)                 | OPS             | PM              | DEV                  | CL                  |
+| Publicación en tiendas (App Store/Play)  | PM              | PM              | DEV                  | CL                  |
+| Monitoreo del sistema                    | OPS             | PM              | DEV                  | QA                  |
+| Mantenimiento del software               | DEV             | PM              | OPS                  | CL                  |
+| Soporte al cliente                       | PM              | PM              | DEV                  | CL                  |
+| Gestión de costos e infraestructura      | PM              | PM              | OPS                  | CL                  |
+| Evaluación de métricas y uso             | PM              | PM              | QA, DEV              | CL                  |
 
 ###  Mitigación de Riesgos
 
