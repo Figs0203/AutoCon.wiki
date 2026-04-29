@@ -39,11 +39,11 @@ Para estos costos fijos tomamos en cuenta que las cuentas de tienda para Apple d
 
 | Rubro                        | Valor mensual (COP) | Notas |
 |-----------------------------|--------------------|------|
-| Mantenimiento software      | $400.000           | Dev parcial (soporte + bugs básicos) |
+| Mantenimiento software      | $300.000           | Dev parcial (soporte + bugs básicos) |
 | Infraestructura base        | $150.000           | Instancia bajo demanda AWS |
-| Soporte / servicio cliente  | $200.000           | Bajo volumen, parcial |
+| Soporte / servicio cliente  | $50.000           | soporteautocon@gmail.com |
 | Cuentas tiendas (prorrateo) | $37.200            | Apple + Google |
-| **Total Costos Fijos**      | **$787.000**       | |
+| **Total Costos Fijos**      | **$537.200**       | |
 
 ### Costos Variables (por usuario)
 
