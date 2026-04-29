@@ -51,8 +51,7 @@ Para estos costos fijos tomamos en cuenta que las cuentas de tienda para Apple d
 |--------------------------------|------------------------|------|
 | Uso de infraestructura         | $1.000                 | CPU + requests |
 | Almacenamiento de imágenes     | $1.000                   | Depende de volumen |
-| Transferencia de datos         | $1.000                   | Descargas / uploads |
-| **Total variable / usuario**   | **$3.000**             | |
+| **Total variable / usuario**   | **$2.000**             | |
 
 ## Riesgos
 
