@@ -123,7 +123,7 @@ Adicionalmente se revisó la plantilla a trabajar en el proyecto (ya que todaví
 <img width="1600" alt="image" src="https://github.com/user-attachments/assets/c91e4771-67a3-4725-b23c-16a99f0854ef" />
 
 
-# Weekly 13 (18/04/2026)
+# Weekly 13 (26/04/2026)
 - **Participantes:** Equipo AutoCon
 - **Agenda:** EnEn este encuentro, el equipo de trabajo Autocon se reunió para revisar la parte del presupuesto pre-operación correspondiente a la Segunda Versión del Caso de Negocio, Sección 4.Adicionalmente, cada integrante presentó los avances correspondientes a las tareas asignadas.
 - **Inconvenientes:** No hubo inconvenientes.
