@@ -33,36 +33,18 @@ Actualizar el documento en la Wiki con el **Esquema del Caso de Negocio** comple
 
 ## 3. Manual de Usuario
 
-### Guía
-- ¿El manual explica de forma clara, paso a paso, cómo utilizar las funciones principales de la aplicación, con un lenguaje accesible para el público objetivo?
-- ¿Incluye capturas de pantalla, ejemplos visuales o diagramas que facilitan la comprensión del uso de la app?
+
 
 
 
 ## 4. Despliegue de la Aplicación
 
-La aplicación debe estar desplegada en una **nube pública** (de forma manual o automática).  
-Adjuntar el link a la aplicación en la Wiki y en el `README`.
-
-### Despliegue
-- ¿La aplicación está desplegada correctamente en una nube pública?
-- En caso de **despliegue automático:** ¿Es el proceso mantenible y escalable?
-- En caso de **despliegue manual:** ¿Es el proceso seguro y resiliente a errores?
-
-### Accesibilidad
-- ¿La aplicación es accesible desde internet?
-
-### Documentación
-- ¿La documentación del proceso de despliegue es completa y clara?
-
-
 
 ## 5. Desarrollo de Código – Sprint 3
 
-Entregable: **MVP funcional** con las funcionalidades planeadas para el Sprint 3 en el repositorio.
+**MVP funcional** con las funcionalidades planeadas para el Sprint 3 en el repositorio.
 
 ### Cumplimiento Funcional para este sprint
-
 
 | HU | Historia de Usuario | Descripción | Issues relacionados | Complejidad |
 |---|---|---|---|---|
