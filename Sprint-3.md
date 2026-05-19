@@ -52,6 +52,46 @@ Actualizar el documento en la Wiki con el **Esquema del Caso de Negocio** comple
 | HU-17 | Archivar formularios antiguos | Como socio, quiero archivar formularios antiguos para mantener organizado el sistema sin perder información histórica. Incluye opción de desarchivar y sección de formularios archivados. | [#18](https://github.com/Figs0203/AutoCon/issues/18) | Media |
 | HU-21 | Barra de progreso en formulario guardado | Como usuario que retoma un formulario parcialmente diligenciado, quiero ver una barra de progreso que indique hasta dónde completé el formulario para continuar sin buscarlo manualmente. | [#64](https://github.com/Figs0203/AutoCon/issues/64) · Resuelve [BUG-02 #49](https://github.com/Figs0203/AutoCon/issues/49) · Relacionado con [HU-15 #16](https://github.com/Figs0203/AutoCon/issues/16) | Media |
 
+
+---
+
+### Pruebas automáticas para las HUs
+
+### HU-05 Visualizar usuarios registrados
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|---|---|---|
+| Visualización de lista de usuarios por un Socio | Escenarios (Happy Path) | Se valida que un usuario autenticado con el rol de Socio obtenga exitosamente (status 200) la lista de usuarios del sistema con los campos requeridos (nombre, rol, fecha de registro), asegurando la función principal. |
+| Consulta de usuarios sin registros existentes | Escenarios (Flujo Alternativo) | Se verifica el comportamiento del sistema cuando no hay usuarios en la base de datos (además del consultante), garantizando que retorne un status 200 con una lista vacía o mensaje informativo sin producir errores en el backend. |
+| Restricción de acceso para roles no permitidos | Integración / Seguridad (Flujo Alternativo) | Se prueba que un usuario con rol distinto (Supervisor Técnico) reciba un error de acceso denegado (status 403 Forbidden) al intentar acceder a esta lista, validando la integridad del control de acceso. |
+
+[**Link a test en users**](https://github.com/Figs0203/AutoCon/blob/main/autocon-server/users/tests/test_visualizar_usuarios.py)
+
+<br>
+
+### HU-17 Archivar formularios antiguos
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|---|---|---|
+| Archivar exitosamente un formulario | Escenarios (Happy Path) | Se verifica que un Socio pueda archivar correctamente un registro, y que esto se refleje en los listados correspondientes: desapareciendo de la ruta general y mostrándose en el endpoint de archivados. |
+| Intento de archivar por rol no autorizado | Integración / Seguridad (Flujo Alternativo) | Se valida que el sistema rechace peticiones de archivo (status 403) provenientes de perfiles que no sean Socio (ej: Supervisor Técnico), asegurando el principio de exclusividad de la funcionalidad. |
+| Consulta de lista de archivados estando vacía | Escenarios (Flujo Alternativo) | Se comprueba que si la base de datos no cuenta con formularios archivados, la consulta al endpoint no falle y devuelva adecuadamente un status 200 con estructura vacía o informativa. |
+
+[**Link a test en formats**](https://github.com/Figs0203/AutoCon/blob/main/autocon-server/formats/tests/test_archivar_formularios.py)
+
+<br>
+
+### HU-21 Barra de progreso en formulario guardado
+
+| Funcionalidad | Tipo de Prueba | Justificación |
+|---|---|---|
+| Obtención de progreso parcial (resolución de bug) | Escenarios (Happy Path) | Se valida que al consultar un formulario parcialmente diligenciado, la API ahora envíe la llave `progreso` (corrigiendo el BUG-02) y que su valor sea coherente (entre 1 y 99). |
+| Inicialización de progreso en formulario vacío | Escenarios (Flujo Alternativo) | Se asegura que al recuperar un formulario recién creado o sin ninguna respuesta diligenciada, el indicador de progreso inicie correctamente reportando el valor 0. |
+| Progreso completo en formulario finalizado | Escenarios (Flujo Alternativo) | Se verifica que, al consultar un formulario donde se hayan completado todos los campos, el campo progreso arroje el límite superior indicando 100 exacto, garantizando los límites matemáticos del progreso. |
+
+[**Link a test en formats**](https://github.com/Figs0203/AutoCon/blob/main/autocon-server/formats/tests/test_barra_progreso.py)
+
+
 ### Gestión Técnica del Desarrollo
 - Manejo del backlog: [backlog](https://github.com/users/Figs0203/projects/7)
 - Github code: [code](https://github.com/Figs0203/AutoCon)
