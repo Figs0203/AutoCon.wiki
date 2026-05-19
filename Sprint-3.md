@@ -33,8 +33,12 @@ Actualizar el documento en la Wiki con el **Esquema del Caso de Negocio** comple
 
 ## 3. Manual de Usuario
 
+El manual de usuario de AutoCon documenta paso a paso el uso de todas 
+las funciones principales de la aplicación, con lenguaje accesible para 
+el público objetivo e incluye capturas de pantalla, ejemplos visuales y 
+diagramas que facilitan la comprensión.
 
-
+🔗 [Ver Manual de Usuario — AutoCon](https://lauraindabur.github.io/manual-autocon/)
 
 
 ## 4. Despliegue de la Aplicación
