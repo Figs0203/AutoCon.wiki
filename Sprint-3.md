@@ -38,7 +38,7 @@ las funciones principales de la aplicación, con lenguaje accesible para
 el público objetivo e incluye capturas de pantalla, ejemplos visuales y 
 diagramas que facilitan la comprensión.
 
-🔗 [Ver Manual de Usuario — AutoCon](https://lauraindabur.github.io/manual-autocon/)
+→ [Ver Manual de Usuario — AutoCon](https://lauraindabur.github.io/manual-autocon/)
 
 
 ## 4. Despliegue de la Aplicación
