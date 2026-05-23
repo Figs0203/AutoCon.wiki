@@ -65,6 +65,7 @@ diagramas que facilitan la comprensión.
 
 ## 4. Despliegue de la Aplicación
 
+El despliegue de esta aplicación se ha realizado siguiendo el diagrama de arquitectura (cliente-servidor) y componentes planteados desde el Sprint 0, para esto se ha usado una *Máquina de Virtual Azure* con sistema operativo *Linux Ubuntu* versión 24.04, aqui se ha montado un contenedor de *docker* siguiendo una arquitectura tipo *monolito* con todo el backend de servidor y la base de datos. Para el cliente móvil se ha creado una landing page estática con manual de usuario y link de descarga para el *archivo compilado* .apk que nos provee *Expo*, una vez descargado e instalado en el dispositivo móvil es posible realizar el registro y/o inicio de sesión para realizar todas las peticiónes que llegan directamente a la ip pública de Azure. 
 
 ## 5. Desarrollo de Código – Sprint 3
 
