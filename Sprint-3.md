@@ -11,6 +11,8 @@ Actualizar el documento en la Wiki con el **Esquema del Caso de Negocio** comple
 #### Análisis
 - ¿El análisis demuestra si el proyecto es viable técnica y operativamente según la información presentada?
 
+Se puede decir que sí. Técnicamente, el backend corre en un contenedor Docker sobre una máquina en Azure, lo que garantiza aislamiento, escalabilidad y disponibilidad. También teniendo en cuenta que el frontend opera de forma independiente y permite la instalación de la app móvil. Operativamente, la plataforma ya está en funcionamiento con dos roles diferenciados, formularios digitales y generación de PDFs. 
+
 #### Conclusión
 - ¿La conclusión del Caso de Negocio es coherente con el análisis de viabilidad y costo-beneficio del proyecto?
 
