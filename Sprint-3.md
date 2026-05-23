@@ -24,13 +24,32 @@ Sí. El uso de Azure con Docker optimiza costos al evitar infraestructura físic
 ### Ejecución de Pruebas de Usabilidad
 
 #### Protocolo
-- ¿Se aplicaron todas las tareas definidas en el protocolo tal como estaban planteadas?
-- ¿Se reclutaron y utilizaron participantes que representen al público objetivo definido?
-- ¿Se formularon correctamente las preguntas de seguimiento o entrevista posterior según el protocolo?
+
+- **¿Se aplicaron todas las tareas definidas en el protocolo tal como estaban planteadas?**
+Sí. Se ejecutaron las dos tareas definidas en el protocolo de pruebas: la Prueba #1 (completar el formulario y adjuntar 2 imágenes) y la Prueba #2 (diligenciar completamente el formulario y guardarlo o enviarlo). Ambas se llevaron a cabo en el entorno real del proyecto Treebal (Calle 12 Sur #25-163, Los Balsos, Medellín), lo que permitió simular condiciones auténticas de uso de la aplicación.
+
+<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/ab5e82ed-cbcc-4460-8fa6-03cf873265b7" />
+
+
+- **¿Se reclutaron y utilizaron participantes que representen al público objetivo definido?**
+Sí. Los participantes incluyeron 2 Supervisores (Nicolas Garcia y Manuela Garcia) y 1 Socio/Product Owner (Tatiana de la Rosa), perfiles directamente relacionados con los roles que utilizarán la aplicación en campo. Esto garantizó que los resultados reflejaran el comportamiento real del público objetivo. Adicionalmente, se utilizaron diferentes dispositivos móviles (iOS y Android, tablets y teléfonos celulares) para cubrir la diversidad tecnológica de los usuarios.
+
+- **¿Se formularon correctamente las preguntas de seguimiento o entrevista posterior según el protocolo?**
+Sí. Tras cada prueba se aplicó un cuestionario estructurado con preguntas de seguimiento pertinentes a cada tarea. Para la Prueba #1 se indagó sobre tiempo empleado, posibles cambios al proceso de adjuntar imágenes y momentos de confusión. Para la Prueba #2 se preguntó sobre completitud de la tarea, necesidad de ayuda, percepción del progreso dentro del formulario y sugerencias de mejora para agilizar tareas repetitivas. Las preguntas fueron abiertas y cerradas, permitiendo capturar tanto métricas cuantitativas como percepciones cualitativas.
+
+<img width="956" height="696" alt="image" src="https://github.com/user-attachments/assets/fd37fd98-e726-418a-bdae-8ee606b58488" />
+
+
 
 #### Resultado
-- ¿Se recopilaron los datos esperados (tiempos, errores, satisfacción, observaciones)?
-- ¿Se hizo un correcto análisis de los resultados y se plantearon conclusiones congruentes?
+
+- **¿Se recopilaron los datos esperados (tiempos, errores, satisfacción, observaciones)?**
+Sí. En la Prueba #1 se recopilaron datos de tasa de éxito (2/2 usuarios completaron correctamente), tiempos de ejecución (todos en el rango de 3–5 minutos) y observaciones cualitativas sobre el proceso de adjuntar imágenes. En la Prueba #2 se midió la tasa de completitud (2/3 correctamente, 1/3 parcialmente), la necesidad de ayuda externa (0/3 usuarios la requirieron) y se recogieron respuestas abiertas sobre la percepción de la barra de progreso y sugerencias de mejora. Los datos fueron suficientes para trazar conclusiones tanto de usabilidad funcional como de experiencia de usuario.
+
+- **¿Se hizo un correcto análisis de los resultados y se plantearon conclusiones congruentes?**
+Sí. El análisis derivó en insights accionables y coherentes con los datos obtenidos. Para la Prueba #1 se identificó que la funcionalidad es clara y útil, y se propuso como mejora futura la opción de tomar fotos directamente desde la app, necesidad emergente del contexto de trabajo de campo. Para la Prueba #2 el análisis detectó que la barra de progreso fue determinante para la correcta navegación, y se formularon recomendaciones concretas: incorporar un índice o subsecciones para formularios extensos (+40 campos), optimizar los campos de selección y mejorar las unidades de medida disponibles. Las conclusiones son congruentes con las dificultades observadas y apuntan directamente a mejoras de la próxima iteración.
+
+<img width="946" height="971" alt="image" src="https://github.com/user-attachments/assets/d15e3b49-d3c1-4406-80a1-f547f3953f66" />
 
 
 
