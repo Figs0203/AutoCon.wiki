@@ -16,6 +16,7 @@ Se puede decir que sí. Técnicamente, el backend corre en un contenedor Docker 
 #### Conclusión
 - ¿La conclusión del Caso de Negocio es coherente con el análisis de viabilidad y costo-beneficio del proyecto?
 
+Sí. El uso de Azure con Docker optimiza costos al evitar infraestructura física propia. La arquitectura desacoplada (backend independiente del frontend) reduce riesgos operativos y facilita el mantenimiento. Destacando su objetivo clave, pasar del diligenciamiento físico al digital, para así garantizar una mejor gestión y reducir alguna pérdida de datos. Todos aquellos formularios se guardaran en nuestro docker
 
 
 ## 2. Resultados de Pruebas de Usabilidad
