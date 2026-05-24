@@ -96,6 +96,8 @@ Link para descargar la app: [Autocon](https://expo.dev/accounts/usr9583/projects
 
 [**Link a test en users**](https://github.com/Figs0203/AutoCon/blob/main/autocon-server/users/tests/test_visualizar_usuarios.py)
 
+<img width="1505" height="383" alt="image" src="https://github.com/user-attachments/assets/ad6d0f1a-b886-4b30-bf94-49be4958afb0" />
+
 <br>
 
 ### HU-17 Archivar formularios antiguos
@@ -107,6 +109,8 @@ Link para descargar la app: [Autocon](https://expo.dev/accounts/usr9583/projects
 | Consulta de lista de archivados estando vacía | Escenarios (Flujo Alternativo) | Se comprueba que si la base de datos no cuenta con formularios archivados, la consulta al endpoint no falle y devuelva adecuadamente un status 200 con estructura vacía o informativa. |
 
 [**Link a test en formats**](https://github.com/Figs0203/AutoCon/blob/main/autocon-server/formats/tests/test_archivar_formularios.py)
+
+<img width="1505" height="355" alt="image" src="https://github.com/user-attachments/assets/7b81a8f6-6d5d-493c-91e6-e4aeefb57f4a" />
 
 <br>
 
@@ -120,7 +124,58 @@ Link para descargar la app: [Autocon](https://expo.dev/accounts/usr9583/projects
 
 [**Link a test en formats**](https://github.com/Figs0203/AutoCon/blob/main/autocon-server/formats/tests/test_barra_progreso.py)
 
+<img width="1579" height="383" alt="image" src="https://github.com/user-attachments/assets/87748083-8281-4184-95da-b6ee11239cfa" />
 
+---
+
+### Cobertura de pruebas por módulo
+
+| Módulo | Sentencias | Faltantes | Cobertura |
+|--------|-----------|-----------|----------|
+| `formats/__init__.py` | 0 | 0 | 100% |
+| `formats/admin.py` | 5 | 0 | 100% |
+| `formats/apps.py` | 3 | 0 | 100% |
+| `formats/models.py` | 35 | 3 | 91% |
+| `formats/serializers.py` | 17 | 0 | 100% |
+| `formats/urls.py` | 3 | 0 | 100% |
+| `formats/views.py` | 365 | 78 | 79% |
+| `formats/management/cargar_formatos.py` | 30 | 30 | 20% |
+| `users/__init__.py` | 0 | 0 | 100% |
+| `users/admin.py` | 3 | 0 | 100% |
+| `users/apps.py` | 3 | 0 | 100% |
+| `users/models.py` | 10 | 1 | 90% |
+| `users/serializers.py` | 42 | 3 | 93% |
+
+### Cobertura de archivos de prueba
+
+| Archivo de prueba | Sentencias | Faltantes | Cobertura |
+|-------------------|-----------|-----------|----------|
+| `formats/test_archivar_formularios.py` | 69 | 4 | 94% |
+| `formats/test_autoguardado.py` | 51 | 0 | 100% |
+| `formats/test_barra_progreso.py` | 58 | 0 | 100% |
+| `formats/test_busqueda_filtros.py` | 46 | 5 | 89% |
+| `formats/test_diligenciamiento.py` | 36 | 0 | 100% |
+| `formats/test_dummy.py` | 2 | 0 | 100% |
+| `formats/test_finalizar_form.py` | 39 | 0 | 100% |
+| `formats/test_form_no_usados.py` | 45 | 0 | 100% |
+| `formats/test_imagenes.py` | 93 | 0 | 100% |
+| `formats/test_nombre_formulario.py` | 55 | 1 | 98% |
+| `formats/test_reporte_pdf.py` | 45 | 0 | 100% |
+| `formats/test_ultimo_punto_guardado.py` | 40 | 0 | 100% |
+| `formats/test_visualizar_form.py` | 32 | 0 | 100% |
+| `users/test_inicio_sesion.py` | 44 | 0 | 100% |
+| `users/test_registro.py` | 35 | 0 | 100% |
+| `users/test_visualizar_usuarios.py` | 47 | 2 | 96% |
+
+---
+
+### Análisis de cobertura
+
+Los módulos de configuración, serializadores, URLs y la mayoría de archivos de prueba alcanzaron el 100% de cobertura. Los módulos `formats/views.py` (79%) y `formats/management/cargar_formatos.py` (20%) presentan las brechas más significativas y representan oportunidades de mejora para próximas iteraciones.
 ### Gestión Técnica del Desarrollo
 - Manejo del backlog: [backlog](https://github.com/users/Figs0203/projects/7)
 - Github code: [code](https://github.com/Figs0203/AutoCon)
+
+
+
+
