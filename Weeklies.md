@@ -140,7 +140,7 @@ Adicionalmente se revisó la plantilla a trabajar en el proyecto (ya que todaví
 
 ---
 
-# Weekly 15 - Sprint Review (05/05/2026)
+# Weekly 15 - Sprint Review (06/05/2026)
 - **Participantes:** Equipo AutoCon
 - **Agenda:** En esta sesión se revisó los criterios de aceptación cumplidos y se definió los objetivos y tareas prioritarias que se abordarán en el Sprint 3.
 - **Inconvenientes:** No hubo inconvenientes. La sesión fue principalmente de evaluación y planificación.
@@ -148,7 +148,7 @@ Adicionalmente se revisó la plantilla a trabajar en el proyecto (ya que todaví
 
 ---
 
-# Weekly 16 (12/05/2026)
+# Weekly 16 (13/05/2026)
 - **Participantes:** Equipo AutoCon
 - **Agenda:** Con el inicio del Sprint 3, el equipo realizó la asignación de las nuevas historias de usuario. Se aplicaron las sugerencias recogidas en la retrospectiva del sprint anterior y cada integrante expuso su plan de trabajo para las próximas semanas. La sesión estuvo orientada al desarrollo técnico y a la mejora continua del producto.
 - **Inconvenientes:** No hubo inconvenientes.
@@ -156,7 +156,7 @@ Adicionalmente se revisó la plantilla a trabajar en el proyecto (ya que todaví
 
 ---
 
-# Weekly 17 (19/05/2026)
+# Weekly 17 (20/05/2026)
 - **Participantes:** Equipo AutoCon
 - **Agenda:** En esta sesión el equipo realizó la verificación interna del Sprint 3. Se llevó a cabo la entrega del MVP final, presentando la versión funcional del proyecto con las características principales implementadas y validadas. Se desplegaron las pruebas de usabilidad, se integraron las pruebas automáticas a las historias de usuario correspondientes y se revisaron las HU faltantes para garantizar que todo estuviera completo y organizado antes del cierre del proyecto.
 - **Inconvenientes:** No hubo inconvenientes.
