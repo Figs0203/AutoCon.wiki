@@ -67,6 +67,8 @@ diagramas que facilitan la comprensión.
 
 El despliegue de esta aplicación se ha realizado siguiendo el diagrama de arquitectura (cliente-servidor) y componentes planteados desde el Sprint 0, para esto se ha usado una *Máquina de Virtual Azure* con sistema operativo *Linux Ubuntu* versión 24.04, aqui se ha montado un contenedor de *docker* siguiendo una arquitectura tipo *monolito* con todo el backend de servidor y la base de datos. Para el cliente móvil se ha creado una landing page estática con manual de usuario y link de descarga para el *archivo compilado* .apk que nos provee *Expo*, una vez descargado e instalado en el dispositivo móvil es posible realizar el registro y/o inicio de sesión para realizar todas las peticiónes que llegan directamente a la ip pública de Azure. 
 
+Link para descargar la app: [Autocon](https://expo.dev/accounts/usr9583/projects/autocon-mobile/builds/7bdc465f-03be-44d3-b8e1-984a2fa07d2b)
+
 ## 5. Desarrollo de Código – Sprint 3
 
 **MVP funcional** con las funcionalidades planeadas para el Sprint 3 en el repositorio.
