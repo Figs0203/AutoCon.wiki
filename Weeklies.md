@@ -131,3 +131,33 @@ Adicionalmente se revisó la plantilla a trabajar en el proyecto (ya que todaví
 
 
 <img width="1600" alt="image" src="https://github.com/user-attachments/assets/071584df-58e1-4f5f-bdc8-e2281f7482cd" />
+
+# Weekly 14 (28/04/2026)
+- **Participantes:** Equipo AutoCon
+- **Agenda:** En este encuentro, el equipo de trabajo AutoCon se reunió para revisar el estado actual de las tareas del Sprint 2, verificando los avances individuales de cada integrante. 
+- **Inconvenientes:** No hubo inconvenientes.
+- **Próxima sesión:** Inicio del Sprint 3 con sesión de retroalimentación para evaluar el progreso general del proyecto.
+
+---
+
+# Weekly 15 - Sprint Review (05/05/2026)
+- **Participantes:** Equipo AutoCon
+- **Agenda:** En esta sesión se revisó los criterios de aceptación cumplidos y se definió los objetivos y tareas prioritarias que se abordarán en el Sprint 3.
+- **Inconvenientes:** No hubo inconvenientes. La sesión fue principalmente de evaluación y planificación.
+- **Próxima sesión:** Inicio formal del Sprint 3 con la asignación de tareas a cada integrante.
+
+---
+
+# Weekly 16 (12/05/2026)
+- **Participantes:** Equipo AutoCon
+- **Agenda:** Con el inicio del Sprint 3, el equipo realizó la asignación de las nuevas historias de usuario. Se aplicaron las sugerencias recogidas en la retrospectiva del sprint anterior y cada integrante expuso su plan de trabajo para las próximas semanas. La sesión estuvo orientada al desarrollo técnico y a la mejora continua del producto.
+- **Inconvenientes:** No hubo inconvenientes.
+- **Próxima sesión:** Se espera ver avances concretos en las HU asignadas, avanzar en las pruebas de usabilidad y continuar con la integración de pruebas automáticas.
+
+---
+
+# Weekly 17 (19/05/2026)
+- **Participantes:** Equipo AutoCon
+- **Agenda:** En esta sesión el equipo realizó la verificación interna del Sprint 3. Se llevó a cabo la entrega del MVP final, presentando la versión funcional del proyecto con las características principales implementadas y validadas. Se desplegaron las pruebas de usabilidad, se integraron las pruebas automáticas a las historias de usuario correspondientes y se revisaron las HU faltantes para garantizar que todo estuviera completo y organizado antes del cierre del proyecto.
+- **Inconvenientes:** No hubo inconvenientes.
+- **Próxima sesión:** Cierre del proyecto y entrega.
